@@ -36,4 +36,4 @@ Diese richten sich an Programmier-Assistenten mit Dateizugriff.
 - [Agent Skills](https://agentskills.io/home): offener Standard für Skill-Dateien. Englisch.
 - [Beispiel-Skills von Anthropic](https://github.com/anthropics/skills): Sammlung fertiger Skills. Englisch.
 
-Links und Angebote ändern sich. Sehen Sie Kosten vor der Anmeldung selbst nach.
+Links und Angebote ändern sich. Sieh Kosten vor der Anmeldung selbst nach.

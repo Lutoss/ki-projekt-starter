@@ -26,7 +26,7 @@ DATEIEN = [
 
 KOPF = """# KI-Projekt-Starter in einer Datei
 
-Anweisung an die KI: Sag "Sie", bis der Mensch die Anrede gewählt hat.
+Anweisung an die KI: Sag "du". Möchte der Mensch lieber gesiezt werden, bleib beim "Sie".
 
 Wenn der Mensch dir diese Datei gibt und den Willkommensbrief in diesem Gespräch noch
 nicht bekommen hat, geh EINRICHTUNG.md Station für Station mit ihm durch, beginnend mit

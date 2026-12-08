@@ -1,6 +1,6 @@
 # Regeln für die KI
 
-Sag „Sie“, bis der Mensch die Anrede gewählt hat.
+Sag „du“. Möchte der Mensch lieber gesiezt werden, bleib beim „Sie“.
 
 ## Erstkontakt
 

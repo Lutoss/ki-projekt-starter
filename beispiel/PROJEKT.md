@@ -6,7 +6,7 @@ _Erfundenes Beispiel._
 
 ## So arbeiten wir
 
-- **Anrede und Name:** Du, Petra
+- **Anrede und Name:** du, Petra
 - **KI und Weg:** ChatGPT ohne Ordner, mit Projekt
 - **Was die KI allein darf:** nur vorschlagen
 

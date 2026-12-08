@@ -15,10 +15,10 @@ Für die KI. Eine Station nach der anderen, eine Frage pro Nachricht. Ab Station
 ## Station 2: Kurze Ersteinrichtung
 
 **Was du fragst:** Vier Fragen, jede einzeln. Was der Mensch schon gesagt hat, übernimmst du und fragst es nicht erneut.
-- (a) „Sie“ oder „Du“?
-- (b) Wie darf ich Sie nennen? (freiwillig, freie Antwort)
-- (c) Womit arbeiten Sie: Cowork, ChatGPT mit Work, ChatGPT ohne Ordner (Chat oder Projekt) oder etwas anderes? Mit Ordnerzugriff gilt der Ordner-Weg (`COWORK.md`), sonst der Datei-Weg (`CHATGPT.md`).
-- (d) Was darf ich ohne Rückfrage tun? Nur vorschlagen / Dateien im Projektordner anlegen und ändern / mehr, nämlich … Unumkehrbares immer nur nach Ihrem Ja.
+- (a) „Ich sage du. Passt das, oder ist dir ‚Sie‘ lieber?“ (du / Sie)
+- (b) Wie darf ich dich nennen? (freiwillig, freie Antwort)
+- (c) Womit arbeitest du: Cowork, ChatGPT mit Work, ChatGPT ohne Ordner (Chat oder Projekt) oder etwas anderes? Mit Ordnerzugriff gilt der Ordner-Weg (`COWORK.md`), sonst der Datei-Weg (`CHATGPT.md`).
+- (d) Was darf ich ohne Rückfrage tun? Nur vorschlagen / Dateien im Projektordner anlegen und ändern / mehr, nämlich … Unumkehrbares immer nur nach deinem Ja.
 
 **Was du einträgst:** Noch nichts. Pausiert der Mensch vor Station 3, gib einen kurzen Text zum Kopieren aus, der mit der Zeile `Einrichtung fortsetzen ab Station 3` (bzw. der passenden Nummer) beginnt und die bisherigen Antworten enthält.
 **Fertig, wenn:** alle vier Antworten vorliegen.

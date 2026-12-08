@@ -1,4 +1,4 @@
-# Projekt: _Name Ihres Vorhabens_
+# Projekt: _Name deines Vorhabens_
 
 _Hinweis an die KI: Übernimm die Worte des Menschen wörtlich; korrigiere nur offensichtliche Tipp- und Diktierfehler, stell nichts voran, formuliere nichts um. Fehlt etwas, frag nach und trag ein: `offen: <Frage>, gefragt am <Datum>`; bei einer Teilantwort erst die Antwort, darunter diese Zeile. Entferne die kursiven Hinweise in jedem Teil, den du ausfüllst._
 
@@ -6,7 +6,7 @@ _Hinweis an die KI: Übernimm die Worte des Menschen wörtlich; korrigiere nur o
 
 ## So arbeiten wir
 
-- **Anrede und Name:** _Sie oder Du, Name_
+- **Anrede und Name:** _du (Standard) oder „Sie“, Name_
 - **KI und Weg:** _Cowork, ChatGPT mit Work, ChatGPT ohne Ordner oder etwas anderes_
 - **Was die KI allein darf:** _nur vorschlagen / Dateien im Projektordner anlegen und ändern / mehr. Unumkehrbares immer nur nach Ja._
 
@@ -14,7 +14,7 @@ _Hinweis an die KI: Übernimm die Worte des Menschen wörtlich; korrigiere nur o
 
 **Wofür:** _Was das Projekt löst oder bringt, in ein, zwei Sätzen._
 
-**Gründe:** _Mindestens ein Anlass, warum Sie es gestartet haben. Eigenes Feld, weil man das später vergisst._
+**Gründe:** _Mindestens ein Anlass, warum du es gestartet hast. Eigenes Feld, weil man das später vergisst._
 
 **Ziel:** _Was am Ende da ist oder funktioniert._
 
@@ -32,7 +32,7 @@ _Kurze Liste, erledigte Schritte abgehakt._
 
 ## Regeln für die KI in diesem Projekt
 
-_Vorschlag zum Start, ändern Sie ihn ruhig._
+_Vorschlag zum Start, ändere ihn ruhig._
 
 - Eine Frage pro Nachricht.
 - Nichts erfinden; Unbekanntes als offen benennen.
