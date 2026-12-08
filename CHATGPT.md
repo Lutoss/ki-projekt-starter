@@ -12,7 +12,7 @@ Laut OpenAI-Hilfe kann „Work“ in der Desktop-App einen Ordner öffnen, wenn 
 Lade https://github.com/KONTO/ki-projekt-starter herunter. Lies dort zuerst die Datei AGENTS.md und geh das Kit mit mir durch.
 ```
 
-Klappt das Herunterladen nicht, laden Sie das Kit selbst: auf GitHub die grüne Schaltfläche „Code“, dann „Download ZIP“. Entpacken Sie es in Ihren Ordner und schreiben Sie:
+Klappt das Herunterladen nicht: auf GitHub „Code“, dann „Download ZIP“, in Ihren Ordner entpacken, dann:
 
 ```
 Das Kit liegt in diesem Ordner im entpackten Kit-Ordner. Lies dort zuerst die Datei AGENTS.md und geh das Kit mit mir durch.
@@ -25,7 +25,7 @@ Danach läuft es wie bei Cowork (`COWORK.md`), auch Sitzungsende und nächstes M
 Im Web und am Handy hat „Work“ keinen direkten Zugriff auf Ihre Dateien. Dann:
 
 1. Laden Sie `kit-in-einer-datei.md` von GitHub herunter (Datei öffnen, Rohdatei herunterladen).
-2. Laden Sie sie in einen Chat hoch, besser in ein Projekt; dort hat die KI die Regeln in jedem neuen Chat. Projekte gibt es je nach Tarif: https://help.openai.com/de-de/articles/10169521-projects-in-chatgpt
+2. Laden Sie sie in einen Chat hoch, besser in ein Projekt (dann gilt sie in jedem neuen Chat; je nach Tarif): https://help.openai.com/de-de/articles/10169521-projects-in-chatgpt
 3. Tragen Sie im Projekt unter Einstellungen › Anweisungen ein:
 
 ```
@@ -48,7 +48,7 @@ Ihre Dateien `PROJEKT.md` und `BESCHLUESSE.md` entstehen erst im Lauf der Einric
 Für heute Schluss. Gib mir jetzt die vollständigen geänderten Dateien und den nächsten Schritt.
 ```
 
-ChatGPT ersetzt Projektdateien nicht selbst: Antwort den Projektquellen hinzufügen, falls angeboten, sonst als Datei speichern und hochladen, alte Fassung entfernen. Nächstes Mal im Projekt: „Mach beim Stand in PROJEKT.md weiter.“ Ohne Projekt geben Sie Kit-Datei, PROJEKT.md und BESCHLUESSE.md in den neuen Chat, dann derselbe Satz.
+Im normalen Chat speichern Sie beide Texte auf Ihrem Gerät. In einem ChatGPT-Projekt fügen Sie sie zusätzlich als Projektquellen hinzu (falls angeboten, sonst als Datei hochladen) und entfernen die alte Fassung; ChatGPT ersetzt sie nicht selbst. Nächstes Mal im Projekt: „Mach beim Stand in PROJEKT.md weiter.“ Ohne Projekt geben Sie Kit-Datei, PROJEKT.md und BESCHLUESSE.md in den neuen Chat, dann derselbe Satz.
 
 **Gratis-Tarif.** Laut OpenAI-Hilfe (Stand 08.12.2026): 5 Dateien je Projekt, 3 Datei-Uploads pro Tag. Ist die Grenze beim ersten Start erreicht, öffnen Sie die Kit-Datei und fügen ihren Text in den Chat ein. Ab der zweiten Sitzung können Sie auch Ihren Stand als Text einfügen. Quelle: https://help.openai.com/en/articles/8555545-file-uploads-faq
 

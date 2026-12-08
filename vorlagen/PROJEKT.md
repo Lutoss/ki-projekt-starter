@@ -1,6 +1,6 @@
 # Projekt: _Name Ihres Vorhabens_
 
-_Hinweis an die KI: Schreib den Brief in den Worten des Menschen und glätte ihn nicht. Fehlt ein Feld, frag nach, statt selbst etwas zu ergänzen, und trag ein: `offen: <Frage>, gefragt am <Datum>`. Entferne die kursiven Hinweise in jedem Teil, den du ausfüllst._
+_Hinweis an die KI: Übernimm die Worte des Menschen wörtlich; korrigiere nur offensichtliche Tipp- und Diktierfehler, stell nichts voran, formuliere nichts um. Fehlt etwas, frag nach und trag ein: `offen: <Frage>, gefragt am <Datum>`; bei einer Teilantwort erst die Antwort, darunter diese Zeile. Entferne die kursiven Hinweise in jedem Teil, den du ausfüllst._
 
 **Einrichtung:** noch nicht begonnen
 

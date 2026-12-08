@@ -24,17 +24,17 @@ Das Kit liegt in diesem Ordner im entpackten Kit-Ordner. Lies dort zuerst die Da
 
 ## Wo Ihr Projekt liegt
 
-In einem zweiten Unterordner neben dem Kit, mit Kopien der Vorlagen und Skills. Das Kit selbst bleibt unverändert.
+In einem zweiten Unterordner neben dem Kit, mit Kopien der Vorlagen, von `EINRICHTUNG.md` und der Skills. Später genügt dieser Projektordner.
 
 ## Sitzungsende und nächstes Mal
 
-Zum Schluss:
+Zum Schluss (darf Claude nur vorschlagen, nehmen Sie den Satz aus `CHATGPT.md`, Sitzungsende):
 
 ```
 Für heute Schluss. Halte den Stand fest und sag mir den nächsten Schritt.
 ```
 
-Beim nächsten Mal verbinden Sie denselben Ordner und schreiben (mit Ihrem Projektnamen):
+Beim nächsten Mal verbinden Sie denselben Ordner oder nur den Projektordner und schreiben (mit Ihrem Projektnamen):
 
 ```
 Lies im Ordner <Projektname> zuerst AGENTS.md, dann PROJEKT.md und BESCHLUESSE.md, und mach beim Stand weiter.
@@ -42,4 +42,4 @@ Lies im Ordner <Projektname> zuerst AGENTS.md, dann PROJEKT.md und BESCHLUESSE.m
 
 ## Ausbaustufe
 
-Cowork nutzt die Skills des Kits als normale Dateien. Wer mag, lädt einen Skill-Ordner als ZIP unter Customize › Skills hoch: https://support.claude.com/en/articles/12512180-use-skills-in-claude
+Wer mag, lädt einen Skill-Ordner als ZIP unter Customize › Skills hoch: https://support.claude.com/en/articles/12512180-use-skills-in-claude

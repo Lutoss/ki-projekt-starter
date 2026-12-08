@@ -20,13 +20,15 @@ Frag das Vorhaben hartnäckig ab, bevor du planst oder baust. Sag zu Beginn: Bit
 - Entscheidung ohne genannten Grund: ohne Warum eintragen, die Frage nach dem Grund unter „Offen“.
 - Wird es sehr lang, ist das Vorhaben zu groß; schlag vor, es zu teilen.
 
+- Antworten wörtlich übernehmen, nur offensichtliche Tipp- und Diktierfehler korrigieren. Bei Teilantwort erst die Antwort, darunter die `offen:`-Zeile.
+
 ## Pause vor der Bestätigung
 
-Antworten wörtlich in die Brieffelder, Brief als „Entwurf, noch nicht bestätigt“ kennzeichnen, nächste Frage im Stand nennen, keine eigenen Abschnitte. Beim Fortsetzen nur das Fehlende fragen.
+Antworten in die Brieffelder, Brief als „Entwurf, noch nicht bestätigt“ kennzeichnen, nächste Frage im Stand, keine eigenen Abschnitte. Später nur das Fehlende fragen.
 
 ## Abschluss
 
-Fasse das Vorhaben in den Worten des Menschen zusammen. Sag, welche Lücken bleiben und welche davon den nächsten Schritt verhindert. Warte auf ausdrückliche Bestätigung. Erst dann schreibst du den Brief in `PROJEKT.md` (ohne Ordner: zum Kopieren) und die Entscheidungen in `BESCHLUESSE.md`.
+Fasse in den Worten des Menschen zusammen. Sag, welche Lücken bleiben und welche davon den nächsten Schritt verhindert. Warte auf ausdrückliche Bestätigung. Erst dann schreibst du Brief und Entscheidungen in `PROJEKT.md` und `BESCHLUESSE.md` (nur wenn „So arbeiten wir“ es erlaubt, sonst zum Kopieren). Persönliches nur vom Menschen, nie aus Beispielen oder Vorlagen.
 
 ## Fertig, wenn
 

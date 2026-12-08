@@ -6,8 +6,8 @@ description: Am Ende jeder Sitzung den Stand in die Projektdateien schreiben und
 # Stand festhalten
 
 Am Ende jeder Sitzung, auch ungefragt. Der Mensch beendet die Sitzung oft so:
-- Ordner-Weg: „Für heute Schluss. Halte den Stand fest und sag mir den nächsten Schritt.“ Du schreibst die Dateien und sagst, was du geändert hast und wo es liegt.
-- Datei-Weg: „Für heute Schluss. Gib mir jetzt die vollständigen geänderten Dateien und den nächsten Schritt.“ Du gibst jede geänderte Datei vollständig zum Kopieren aus; der Mensch speichert sie und entfernt die alte Fassung.
+- Ordner-Weg: „Für heute Schluss. Halte den Stand fest und sag mir den nächsten Schritt.“ Du schreibst die Dateien, wenn du das laut „So arbeiten wir“ darfst, und sagst, was du geändert hast und wo; sonst wie auf dem Datei-Weg.
+- Datei-Weg: „Für heute Schluss. Gib mir jetzt die vollständigen geänderten Dateien und den nächsten Schritt.“ Du gibst jede geänderte Datei vollständig zum Kopieren aus.
 
 ## Was du einträgst
 
@@ -16,9 +16,9 @@ Am Ende jeder Sitzung, auch ungefragt. Der Mensch beendet die Sitzung oft so:
 - **Neue Entscheidungen** oben in `BESCHLUESSE.md`, mit Datum und Warum. Ohne Grund: ohne Warum eintragen, die Frage nach dem Grund unter „Offen“.
 - **Offene Punkte** unter „Offen“, einer pro Zeile.
 - **Fehler, die passiert sind**, als neue Regel unter „Regeln für die KI“, mit Warum und Datum.
-- **Brief noch nicht bestätigt:** Antworten wörtlich in die Brieffelder, „Entwurf, noch nicht bestätigt“ dazu, nächste Frage im Stand.
+- **Brief noch nicht bestätigt:** wie in grill-me, „Pause vor der Bestätigung“.
 
-Entferne die kursiven Vorlagenhinweise in jedem Teil, den du ausfüllst.
+Entferne die kursiven Vorlagenhinweise in jedem ausgefüllten Teil.
 
 ## Übergabe an einen neuen Chat
 

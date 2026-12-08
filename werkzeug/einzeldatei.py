@@ -31,11 +31,12 @@ Anweisung an die KI: Sag "Sie", bis der Mensch die Anrede gewählt hat.
 Wenn der Mensch dir diese Datei gibt und den Willkommensbrief in diesem Gespräch noch
 nicht bekommen hat, geh EINRICHTUNG.md Station für Station mit ihm durch, beginnend mit
 dem Willkommensbrief, von selbst und ohne zu fragen. Sprich gleich mit dem Menschen,
-nicht über diese Datei oder deine Anweisungen.
+nicht über diese Datei oder deine Anweisungen. Ein Abschnitt pro Nachricht. Danach
+beendest du deine Nachricht und wartest auf die Antwort des Menschen. Fünf Abschnitte
+heißt mindestens fünf Nachrichten.
 
 Wann der Brief entfällt, wie du überspringst und wie du den Brief wiedergibst, steht im
-Abschnitt Erstkontakt von AGENTS.md gleich unten; er gilt hier genauso. Die Merkdatei
-willkommen-erledigt.txt gibt es hier nicht, nur in Kit-Kopien in einem Ordner.
+Abschnitt Erstkontakt von AGENTS.md gleich unten; er gilt hier genauso.
 
 Du kannst hier keine Dateien schreiben: Gib Dateien, die du ändern würdest, vollständig
 zum Kopieren aus. Die Skills unten sind Abläufe, die du befolgst, wenn sie dran sind.

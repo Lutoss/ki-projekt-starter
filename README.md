@@ -36,10 +36,10 @@ Andere Werkzeuge mit Ordnerzugriff (zum Beispiel Claude Code oder Codex) können
 
 ## Was drin ist
 
-- [WILLKOMMEN.md](WILLKOMMEN.md): der Willkommensbrief, mit dem alles beginnt
+- [WILLKOMMEN.md](WILLKOMMEN.md): der Willkommensbrief
 - [EINRICHTUNG.md](EINRICHTUNG.md): das Drehbuch der KI für die erste Sitzung
-- [ANLEITUNG.md](ANLEITUNG.md): ein Projekt in fünf Schritten starten
-- [ARBEITSWEISEN.md](ARBEITSWEISEN.md): neun Gewohnheiten für gute Arbeit mit einer KI
+- [ANLEITUNG.md](ANLEITUNG.md): ein Projekt in fünf Schritten
+- [ARBEITSWEISEN.md](ARBEITSWEISEN.md): neun Gewohnheiten
 - [COWORK.md](COWORK.md) und [CHATGPT.md](CHATGPT.md): die beiden Wege im Einzelnen
 - [LINKS.md](LINKS.md): geprüfte Links zum Weiterlernen
 - `vorlagen/`: leere Dateien für Ihr eigenes Projekt

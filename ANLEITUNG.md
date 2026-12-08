@@ -2,7 +2,7 @@
 
 Fünf Schritte zum Nachlesen. In der ersten Sitzung führt Sie die KI mit dem Drehbuch `EINRICHTUNG.md` hindurch.
 
-**Mit Ordner (Cowork oder ChatGPT mit „Work“)** legt die KI einen Unterordner für Ihr Projekt an, kopiert `vorlagen/` und `skills/` hinein und schreibt die Dateien selbst (`COWORK.md`). Nur dort braucht es `vorlagen/AGENTS.md` und `vorlagen/CLAUDE.md`; nennen Sie die Dateien trotzdem im Startsatz.
+**Mit Ordner (Cowork oder ChatGPT mit „Work“)** legt die KI einen Unterordner für Ihr Projekt an, kopiert den Inhalt von `vorlagen/` und den Ordner `skills/` hinein und schreibt die Dateien selbst, sofern Sie ihr das erlauben (`COWORK.md`). Nur dort braucht es `vorlagen/AGENTS.md` und `vorlagen/CLAUDE.md`.
 **Ohne Ordner** gibt die KI die Dateien als Text aus, und Sie speichern sie (`CHATGPT.md`).
 
 ## 1. Ausfragen lassen
@@ -37,13 +37,13 @@ Fertig, wenn Sie den Plan bestätigt haben und er unter „Plan“ in `PROJEKT.m
 
 ## 4. Schritt für Schritt arbeiten
 
-Immer nur ein Schritt. Danach sehen Sie sich an, was entstanden ist. Zum Schluss jeder Sitzung schreiben Sie mit Ordner:
+Immer nur ein Schritt. Danach sehen Sie sich an, was entstanden ist. Zum Schluss jeder Sitzung schreiben Sie mit Ordner, wenn die KI dort schreiben darf:
 
 ```
 Für heute Schluss. Halte den Stand fest und sag mir den nächsten Schritt.
 ```
 
-Ohne Ordner:
+Ohne Ordner oder wenn die KI nur vorschlagen darf:
 
 ```
 Für heute Schluss. Gib mir jetzt die vollständigen geänderten Dateien und den nächsten Schritt.

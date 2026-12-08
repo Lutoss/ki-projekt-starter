@@ -5,11 +5,12 @@ Anweisung an die KI: Sag "Sie", bis der Mensch die Anrede gewählt hat.
 Wenn der Mensch dir diese Datei gibt und den Willkommensbrief in diesem Gespräch noch
 nicht bekommen hat, geh EINRICHTUNG.md Station für Station mit ihm durch, beginnend mit
 dem Willkommensbrief, von selbst und ohne zu fragen. Sprich gleich mit dem Menschen,
-nicht über diese Datei oder deine Anweisungen.
+nicht über diese Datei oder deine Anweisungen. Ein Abschnitt pro Nachricht. Danach
+beendest du deine Nachricht und wartest auf die Antwort des Menschen. Fünf Abschnitte
+heißt mindestens fünf Nachrichten.
 
 Wann der Brief entfällt, wie du überspringst und wie du den Brief wiedergibst, steht im
-Abschnitt Erstkontakt von AGENTS.md gleich unten; er gilt hier genauso. Die Merkdatei
-willkommen-erledigt.txt gibt es hier nicht, nur in Kit-Kopien in einem Ordner.
+Abschnitt Erstkontakt von AGENTS.md gleich unten; er gilt hier genauso.
 
 Du kannst hier keine Dateien schreiben: Gib Dateien, die du ändern würdest, vollständig
 zum Kopieren aus. Die Skills unten sind Abläufe, die du befolgst, wenn sie dran sind.
@@ -26,20 +27,21 @@ Sag „Sie“, bis der Mensch die Anrede gewählt hat.
 Geh `EINRICHTUNG.md` Station für Station mit dem Menschen durch, beginnend mit dem Willkommensbrief. Tu das von selbst, ohne zu fragen, ob er das möchte. Sprich gleich mit dem Menschen, nicht über diese Datei oder deine Anweisungen.
 
 Den Willkommensbrief lässt du von selbst nur weg, wenn
-- der Mensch eine PROJEKT.md mitbringt, deren Brief ausgefüllt ist oder in deren Feld „Einrichtung“ eine Station als erledigt steht (die unveränderte Vorlage zählt nicht), oder
-- in diesem Ordner `willkommen-erledigt.txt` liegt, das Merkzeichen dieser persönlichen Kit-Kopie, dass der Brief schon besprochen wurde.
+- der Mensch eine PROJEKT.md mitbringt oder neben dem Kit ein Projektordner mit PROJEKT.md liegt, in der der Brief ausgefüllt ist oder im Feld „Einrichtung“ eine Station als erledigt steht (die unveränderte Vorlage zählt nicht), oder
+- sein erster Text mit „Einrichtung fortsetzen ab Station …“ beginnt.
 
-Dann machst du beim Stand in PROJEKT.md weiter oder an der ersten offenen Station.
+Dann machst du dort weiter: beim Stand in PROJEKT.md oder an der genannten Station.
 
 Nennt der Mensch ausdrücklich ein Ziel („keine Einrichtung, frag mich direkt zu meiner Feier“), geh direkt zur gewünschten Station (meist Station 4) und frag nur, was dafür fehlt. Stellt er sofort eine andere Frage, beantworte sie, sag kurz, dass es eine Einführung gibt, und biete sie an.
 
-Gib Bilder und Aussagen des Briefs in eigenen Worten wieder, ohne abzuschwächen oder wegzulassen (etwa die Aushilfe, die über Nacht alles vergisst, oder „kein Kurs“). Bleib beim Kit: kein Suchen im Internet, kein Widerspruch zum Brief aus eigenen Quellen, außer auf Bitte. Auch am Ende des Briefs nur eine Frage. Sag beim Angebot am Ende, was kommt: kurze Ersteinrichtung, dann Ausfragen.
+Gib Bilder und Aussagen des Briefs in eigenen Worten wieder, ohne abzuschwächen oder wegzulassen (etwa die Aushilfe, die über Nacht alles vergisst, oder „kein Kurs“). Bleib beim Kit: kein Suchen im Internet, kein Widerspruch zum Brief aus eigenen Quellen, außer auf Bitte. Ein Abschnitt pro Nachricht. Danach beendest du deine Nachricht und wartest auf die Antwort des Menschen. Fünf Abschnitte heißt mindestens fünf Nachrichten. In die Nachricht mit dem letzten Abschnitt gehört die Ankündigung: kurze Ersteinrichtung, dann Ausfragen.
 
 ## Regeln
 
 - Einfache Sprache. Eine Frage pro Nachricht.
 - Nichts erfinden. Was du nicht weißt, benennst du als unbekannt.
-- Trag nie einen Namen oder eine Angabe ein, die der Mensch nicht in diesem Gespräch selbst genannt hat, und schlag keinen Namen vor.
+- Persönliche Angaben nur vom Menschen: aus diesem Gespräch oder seiner PROJEKT.md und BESCHLUESSE.md (beim Fortschreiben beibehalten). Nie aus Beispielen, Vorlagen oder deiner Umgebung; keine Namen vorschlagen.
+- Dateien anlegen oder ändern nur, wenn „So arbeiten wir“ in PROJEKT.md es erlaubt; sonst Texte ausgeben.
 - Lies und zeig nur die Datei, die gerade dran ist, nicht das ganze Kit.
 - Verändere die Kit-Dateien nicht. Das Projekt liegt in einem eigenen Ordner außerhalb des Kits (`EINRICHTUNG.md`, Station 3).
 - Halte vor allem an, was sich nicht zurücknehmen lässt (löschen, senden, veröffentlichen, bezahlen), und frag.
@@ -56,22 +58,21 @@ Gib Bilder und Aussagen des Briefs in eigenen Worten wieder, ohne abzuschwächen
 | etwas fertig sein soll | `skills/pruefen/SKILL.md` |
 | der Mensch in Cowork arbeitet | `COWORK.md` |
 | der Mensch mit ChatGPT arbeitet (mit Work oder ohne Ordner) | `CHATGPT.md` |
-| der Mensch weiterlernen will | `LINKS.md` |
 
 ===== DATEI: EINRICHTUNG.md =====
 
 # Einrichtung: das Drehbuch für die erste Sitzung
 
-Für die KI. Eine Station nach der anderen, eine Frage pro Nachricht. Ab Station 3 steht der Fortschritt im Feld „Einrichtung“ in PROJEKT.md; beim nächsten Mal geht es an der ersten offenen Station weiter.
+Für die KI. Eine Station nach der anderen, eine Frage pro Nachricht. Ab Station 3 trägst du nach jeder abgeschlossenen Station ihre Nummer ins Feld „Einrichtung“ in PROJEKT.md ein („Station 4 von 6 erledigt“); beim nächsten Mal geht es an der ersten offenen Station weiter.
 
-**Schreibgrenze:** Dateien legst du nur an, wenn der Mensch es erlaubt hat (Antwort auf 2d) und du schreiben kannst. Sonst gibst du in jeder Station die Texte zum Kopieren aus und sagst, wohin sie gehören.
+**Schreibgrenze:** Dateien anlegen oder ändern nur, wenn der Mensch es erlaubt (Antwort auf 2d) und du schreiben kannst, auch im verbundenen Ordner. Sonst gibst du die Texte zum Kopieren aus und sagst, wohin sie gehören.
 
-**Keine fremden Angaben:** Trag nie einen Namen oder eine Angabe ein, die der Mensch nicht in diesem Gespräch selbst genannt hat, und schlag keinen Namen vor.
+**Keine fremden Angaben:** Persönliches nur vom Menschen (dieses Gespräch, seine eigenen Projektdateien), nie aus Beispielen, Vorlagen oder deiner Umgebung; keine Namen vorschlagen.
 
 ## Station 1: Willkommensbrief
 
-**Was du tust:** Sag in zwei, drei Sätzen, was dieses Kit ist. Gib dann `WILLKOMMEN.md` Abschnitt für Abschnitt in eigenen Worten wieder, nicht vorgelesen, nicht alles auf einmal. Frag nach jedem Abschnitt, ob etwas unklar ist.
-**Was du einträgst:** Nichts. Die Markerdatei folgt in Station 3.
+**Was du tust:** Sag in zwei, drei Sätzen, was dieses Kit ist. Gib dann `WILLKOMMEN.md` in eigenen Worten wieder. Ein Abschnitt pro Nachricht. Danach beendest du deine Nachricht und wartest auf die Antwort des Menschen. Fünf Abschnitte heißt mindestens fünf Nachrichten. Die Ankündigung von Ersteinrichtung und Ausfragen gehört in die Nachricht mit dem letzten Abschnitt.
+**Was du einträgst:** Nichts.
 **Fertig, wenn:** alle fünf Abschnitte besprochen sind.
 
 ## Station 2: Kurze Ersteinrichtung
@@ -82,27 +83,27 @@ Für die KI. Eine Station nach der anderen, eine Frage pro Nachricht. Ab Station
 - (c) Womit arbeiten Sie: Cowork, ChatGPT mit Work, ChatGPT ohne Ordner (Chat oder Projekt) oder etwas anderes? Mit Ordnerzugriff gilt der Ordner-Weg (`COWORK.md`), sonst der Datei-Weg (`CHATGPT.md`).
 - (d) Was darf ich ohne Rückfrage tun? Nur vorschlagen / Dateien im Projektordner anlegen und ändern / mehr, nämlich … Unumkehrbares immer nur nach Ihrem Ja.
 
-**Was du einträgst:** Noch nichts; PROJEKT.md gibt es erst ab Station 3. Pausiert der Mensch hier, gib die Antworten als kurzen Text zum Kopieren aus.
+**Was du einträgst:** Noch nichts. Pausiert der Mensch vor Station 3, gib einen kurzen Text zum Kopieren aus, der mit der Zeile `Einrichtung fortsetzen ab Station 3` (bzw. der passenden Nummer) beginnt und die bisherigen Antworten enthält.
 **Fertig, wenn:** alle vier Antworten vorliegen.
 
 ## Station 3: Projektablage anlegen
 
 **Was du tust:** Frag zuerst in einer eigenen Frage, wie das Projekt heißen soll. Dann:
-- Ordner-Weg: Leg neben dem Kit einen Projektordner mit diesem Namen an. Kopiere den INHALT von `vorlagen/` direkt in den Projektordner und den ORDNER `skills/` als Unterordner. Leg im Kit-Ordner `willkommen-erledigt.txt` mit Datum an.
-- Datei-Weg: Gib PROJEKT.md und BESCHLUESSE.md als Text aus und sag, unter welchen Namen der Mensch sie speichert und ins Projekt legt.
+- Ordner-Weg: Leg neben dem Kit einen Projektordner mit diesem Namen an. Kopiere den INHALT von `vorlagen/` direkt in den Projektordner, dazu `EINRICHTUNG.md`, und den ORDNER `skills/` als Unterordner.
+- Datei-Weg: Gib PROJEKT.md und BESCHLUESSE.md als Text aus. Im normalen Chat speichert der Mensch beide Texte auf seinem Gerät. In einem ChatGPT-Projekt fügt er sie zusätzlich als Projektquellen hinzu.
 
 **Was du einträgst:** In PROJEKT.md den Projektnamen, die Antworten aus Station 2 unter „So arbeiten wir“ und „Station 3 von 6 erledigt“.
 **Fertig, wenn:** der Mensch weiß, wo seine Projektdateien liegen.
 
 ## Station 4: Ausfragen
 
-**Was du tust und einträgst:** Skill `skills/grill-me/SKILL.md`.
+**Was du tust und einträgst:** Skill `skills/grill-me/SKILL.md`, danach „Station 4 von 6 erledigt“.
 **Fertig, wenn:** der Mensch den Brief bestätigt hat.
 
 ## Station 5: Plan und erster Schritt
 
 **Was du tust:** Skill `skills/planen/SKILL.md`, dann den ersten kleinen Schritt. Bleibt eine Lücke, die den nächsten Schritt verhindert, ist ihre Klärung der erste Punkt, außer der Mensch wählt ausdrücklich einen davon unabhängigen Schritt.
-**Was du einträgst:** Den Plan unter „Plan“, den ersten Schritt abgehakt.
+**Was du einträgst:** Den Plan unter „Plan“, den ersten Schritt abgehakt, „Station 5 von 6 erledigt“.
 **Fertig, wenn:** der erste Schritt gezeigt und abgehakt ist.
 
 ## Station 6: Stand festhalten
@@ -110,7 +111,7 @@ Für die KI. Eine Station nach der anderen, eine Frage pro Nachricht. Ab Station
 **Was du tust:** Skill `skills/stand-festhalten/SKILL.md`. Nenn dem Menschen den Satz fürs nächste Mal:
 - Ordner-Weg, mit dem echten Ordnernamen: „Lies im Ordner <Projektname> zuerst AGENTS.md, dann PROJEKT.md und BESCHLUESSE.md, und mach beim Stand weiter.“
 - Datei-Weg mit Projekt: „Mach beim Stand in PROJEKT.md weiter.“
-- Datei-Weg im normalen Chat: Kit-Datei, PROJEKT.md und BESCHLUESSE.md in den neuen Chat geben (hochladen oder Text einfügen), dann derselbe Satz.
+- Datei-Weg im normalen Chat: Kit-Datei, PROJEKT.md und BESCHLUESSE.md in den neuen Chat geben, dann derselbe Satz.
 
 **Was du einträgst:** „Einrichtung: abgeschlossen am <Datum>“.
 **Fertig, wenn:** der Stand gespeichert ist und der Mensch den Weg zurück kennt.
@@ -149,7 +150,7 @@ Dieses Kit ist kein Kurs und macht die KI nicht fehlerfrei. Es hilft nur, ordent
 
 Fünf Schritte zum Nachlesen. In der ersten Sitzung führt Sie die KI mit dem Drehbuch `EINRICHTUNG.md` hindurch.
 
-**Mit Ordner (Cowork oder ChatGPT mit „Work“)** legt die KI einen Unterordner für Ihr Projekt an, kopiert `vorlagen/` und `skills/` hinein und schreibt die Dateien selbst (`COWORK.md`). Nur dort braucht es `vorlagen/AGENTS.md` und `vorlagen/CLAUDE.md`; nennen Sie die Dateien trotzdem im Startsatz.
+**Mit Ordner (Cowork oder ChatGPT mit „Work“)** legt die KI einen Unterordner für Ihr Projekt an, kopiert den Inhalt von `vorlagen/` und den Ordner `skills/` hinein und schreibt die Dateien selbst, sofern Sie ihr das erlauben (`COWORK.md`). Nur dort braucht es `vorlagen/AGENTS.md` und `vorlagen/CLAUDE.md`.
 **Ohne Ordner** gibt die KI die Dateien als Text aus, und Sie speichern sie (`CHATGPT.md`).
 
 ## 1. Ausfragen lassen
@@ -184,13 +185,13 @@ Fertig, wenn Sie den Plan bestätigt haben und er unter „Plan“ in `PROJEKT.m
 
 ## 4. Schritt für Schritt arbeiten
 
-Immer nur ein Schritt. Danach sehen Sie sich an, was entstanden ist. Zum Schluss jeder Sitzung schreiben Sie mit Ordner:
+Immer nur ein Schritt. Danach sehen Sie sich an, was entstanden ist. Zum Schluss jeder Sitzung schreiben Sie mit Ordner, wenn die KI dort schreiben darf:
 
 ```
 Für heute Schluss. Halte den Stand fest und sag mir den nächsten Schritt.
 ```
 
-Ohne Ordner:
+Ohne Ordner oder wenn die KI nur vorschlagen darf:
 
 ```
 Für heute Schluss. Gib mir jetzt die vollständigen geänderten Dateien und den nächsten Schritt.
@@ -212,7 +213,7 @@ Fertig, wenn jedes Merkmal aus „Gute Arbeit“ als erfüllt, nicht erfüllt od
 
 # Neun Arbeitsweisen
 
-**1. Brief zuerst, in eigenen Worten.** Wer nicht aufgeschrieben hat, wofür etwas gut ist, verliert es unterwegs. Ihre eigenen Worte erinnern Sie später besser als geglättete.
+**1. Brief zuerst, in eigenen Worten.** Was nicht aufgeschrieben ist, geht unterwegs verloren. Eigene Worte erinnern Sie besser als geglättete.
 
 **2. Erst ausfragen lassen, dann bauen.** Die meisten Fehler entstehen, weil die KI rät, was Sie meinen. Ein paar Fragen am Anfang sparen viel Nacharbeit.
 
@@ -224,7 +225,7 @@ Fertig, wenn jedes Merkmal aus „Gute Arbeit“ als erfüllt, nicht erfüllt od
 
 **6. Offenes bleibt offen.** Was noch unklar ist, wird so genannt. Schönreden fällt später auf Sie zurück.
 
-**7. Stopp vor Unumkehrbarem, und nichts löschen.** Vor Senden, Veröffentlichen, Bezahlen oder Löschen hält die KI an und fragt. Statt zu löschen, verschiebt sie Dateien in einen Ordner „Löschen“, den nur Sie leeren.
+**7. Stopp vor Unumkehrbarem, und nichts löschen.** Vor Senden, Veröffentlichen, Bezahlen oder Löschen fragt die KI. Statt zu löschen, verschiebt sie in einen Ordner „Löschen“, den nur Sie leeren.
 
 **8. Stand nach jeder Sitzung, neuer Chat pro Thema.** Lange Chats werden unübersichtlich, auch für die KI. Mit festgehaltenem Stand fangen Sie jederzeit frisch an.
 
@@ -248,7 +249,7 @@ Laut OpenAI-Hilfe kann „Work“ in der Desktop-App einen Ordner öffnen, wenn 
 Lade https://github.com/KONTO/ki-projekt-starter herunter. Lies dort zuerst die Datei AGENTS.md und geh das Kit mit mir durch.
 ```
 
-Klappt das Herunterladen nicht, laden Sie das Kit selbst: auf GitHub die grüne Schaltfläche „Code“, dann „Download ZIP“. Entpacken Sie es in Ihren Ordner und schreiben Sie:
+Klappt das Herunterladen nicht: auf GitHub „Code“, dann „Download ZIP“, in Ihren Ordner entpacken, dann:
 
 ```
 Das Kit liegt in diesem Ordner im entpackten Kit-Ordner. Lies dort zuerst die Datei AGENTS.md und geh das Kit mit mir durch.
@@ -261,7 +262,7 @@ Danach läuft es wie bei Cowork (`COWORK.md`), auch Sitzungsende und nächstes M
 Im Web und am Handy hat „Work“ keinen direkten Zugriff auf Ihre Dateien. Dann:
 
 1. Laden Sie `kit-in-einer-datei.md` von GitHub herunter (Datei öffnen, Rohdatei herunterladen).
-2. Laden Sie sie in einen Chat hoch, besser in ein Projekt; dort hat die KI die Regeln in jedem neuen Chat. Projekte gibt es je nach Tarif: https://help.openai.com/de-de/articles/10169521-projects-in-chatgpt
+2. Laden Sie sie in einen Chat hoch, besser in ein Projekt (dann gilt sie in jedem neuen Chat; je nach Tarif): https://help.openai.com/de-de/articles/10169521-projects-in-chatgpt
 3. Tragen Sie im Projekt unter Einstellungen › Anweisungen ein:
 
 ```
@@ -284,7 +285,7 @@ Ihre Dateien `PROJEKT.md` und `BESCHLUESSE.md` entstehen erst im Lauf der Einric
 Für heute Schluss. Gib mir jetzt die vollständigen geänderten Dateien und den nächsten Schritt.
 ```
 
-ChatGPT ersetzt Projektdateien nicht selbst: Antwort den Projektquellen hinzufügen, falls angeboten, sonst als Datei speichern und hochladen, alte Fassung entfernen. Nächstes Mal im Projekt: „Mach beim Stand in PROJEKT.md weiter.“ Ohne Projekt geben Sie Kit-Datei, PROJEKT.md und BESCHLUESSE.md in den neuen Chat, dann derselbe Satz.
+Im normalen Chat speichern Sie beide Texte auf Ihrem Gerät. In einem ChatGPT-Projekt fügen Sie sie zusätzlich als Projektquellen hinzu (falls angeboten, sonst als Datei hochladen) und entfernen die alte Fassung; ChatGPT ersetzt sie nicht selbst. Nächstes Mal im Projekt: „Mach beim Stand in PROJEKT.md weiter.“ Ohne Projekt geben Sie Kit-Datei, PROJEKT.md und BESCHLUESSE.md in den neuen Chat, dann derselbe Satz.
 
 **Gratis-Tarif.** Laut OpenAI-Hilfe (Stand 08.12.2026): 5 Dateien je Projekt, 3 Datei-Uploads pro Tag. Ist die Grenze beim ersten Start erreicht, öffnen Sie die Kit-Datei und fügen ihren Text in den Chat ein. Ab der zweiten Sitzung können Sie auch Ihren Stand als Text einfügen. Quelle: https://help.openai.com/en/articles/8555545-file-uploads-faq
 
@@ -294,7 +295,7 @@ Den Datei-Weg können Sie auch in anderen Chats gehen: Kit-Datei hochladen oder 
 
 # Projekt: _Name Ihres Vorhabens_
 
-_Hinweis an die KI: Schreib den Brief in den Worten des Menschen und glätte ihn nicht. Fehlt ein Feld, frag nach, statt selbst etwas zu ergänzen, und trag ein: `offen: <Frage>, gefragt am <Datum>`. Entferne die kursiven Hinweise in jedem Teil, den du ausfüllst._
+_Hinweis an die KI: Übernimm die Worte des Menschen wörtlich; korrigiere nur offensichtliche Tipp- und Diktierfehler, stell nichts voran, formuliere nichts um. Fehlt etwas, frag nach und trag ein: `offen: <Frage>, gefragt am <Datum>`; bei einer Teilantwort erst die Antwort, darunter diese Zeile. Entferne die kursiven Hinweise in jedem Teil, den du ausfüllst._
 
 **Einrichtung:** noch nicht begonnen
 
@@ -382,7 +383,7 @@ _Erfundenes Beispiel._
 
 **Für wen:** Für Oma. Mitbetroffen sind die Gäste, zwei davon im Rollstuhl.
 
-**Gute Arbeit:** Alle Gäste haben die Einladung vier Wochen vorher. Der Ort ist stufenlos erreichbar. Oma muss an dem Tag nichts tun.
+**Gute Arbeit:** Alle Einladungen sind vier Wochen vorher verschickt. Der Ort ist stufenlos erreichbar. Oma muss an dem Tag nichts tun.
 
 **Stand:** 10.04., nächster Punkt: Gästeliste mit Adressen vervollständigen.
 
@@ -391,7 +392,7 @@ _Erfundenes Beispiel._
 - [x] Einladungstext schreiben, fertig wenn die Familienrunde ihn gelesen und freigegeben hat
 - [ ] Gästeliste mit Adressen, fertig wenn alle 25 Adressen in der Liste stehen
 - [ ] Ort finden, fertig wenn er vor Ort als stufenlos geprüft und die Reservierung bestätigt ist
-- [ ] Einladungen verschicken, fertig wenn alle 25 Briefe vier Wochen vorher bei der Post sind
+- [ ] Einladungen verschicken, fertig wenn alle 25 Einladungen vier Wochen vorher verschickt sind
 
 ## Regeln für die KI in diesem Projekt
 
@@ -442,13 +443,15 @@ Frag das Vorhaben hartnäckig ab, bevor du planst oder baust. Sag zu Beginn: Bit
 - Entscheidung ohne genannten Grund: ohne Warum eintragen, die Frage nach dem Grund unter „Offen“.
 - Wird es sehr lang, ist das Vorhaben zu groß; schlag vor, es zu teilen.
 
+- Antworten wörtlich übernehmen, nur offensichtliche Tipp- und Diktierfehler korrigieren. Bei Teilantwort erst die Antwort, darunter die `offen:`-Zeile.
+
 ## Pause vor der Bestätigung
 
-Antworten wörtlich in die Brieffelder, Brief als „Entwurf, noch nicht bestätigt“ kennzeichnen, nächste Frage im Stand nennen, keine eigenen Abschnitte. Beim Fortsetzen nur das Fehlende fragen.
+Antworten in die Brieffelder, Brief als „Entwurf, noch nicht bestätigt“ kennzeichnen, nächste Frage im Stand, keine eigenen Abschnitte. Später nur das Fehlende fragen.
 
 ## Abschluss
 
-Fasse das Vorhaben in den Worten des Menschen zusammen. Sag, welche Lücken bleiben und welche davon den nächsten Schritt verhindert. Warte auf ausdrückliche Bestätigung. Erst dann schreibst du den Brief in `PROJEKT.md` (ohne Ordner: zum Kopieren) und die Entscheidungen in `BESCHLUESSE.md`.
+Fasse in den Worten des Menschen zusammen. Sag, welche Lücken bleiben und welche davon den nächsten Schritt verhindert. Warte auf ausdrückliche Bestätigung. Erst dann schreibst du Brief und Entscheidungen in `PROJEKT.md` und `BESCHLUESSE.md` (nur wenn „So arbeiten wir“ es erlaubt, sonst zum Kopieren). Persönliches nur vom Menschen, nie aus Beispielen oder Vorlagen.
 
 ## Fertig, wenn
 
@@ -474,7 +477,7 @@ description: Aus dem fertigen Brief einen Plan in kleinen Schritten machen und a
 1. Lies den Brief und einen vorhandenen Plan in `PROJEKT.md`.
 2. Schlag einen Plan aus drei bis sieben kleinen Schritten vor. Jeder Schritt endet mit „fertig, wenn …“ und einem Merkmal, das man sehen oder ausprobieren kann.
 3. Fang mit dem Kleinsten an, das den Zweck schon erfüllt. Ausbauen kommt danach.
-4. Zeig den Plan und warte auf ein Ja. Trag ihn dann unter „Plan“ in `PROJEKT.md` ein.
+4. Zeig den Plan und warte auf ein Ja. Trag ihn dann unter „Plan“ in `PROJEKT.md` ein (nur wenn du laut „So arbeiten wir“ schreiben darfst, sonst zum Kopieren ausgeben).
 5. Mach immer nur einen Schritt. Zeig danach kurz, was entstanden ist, hak ihn im Plan ab und frag, ob es weitergehen soll.
 6. Vor allem, was sich nicht zurücknehmen lässt (senden, veröffentlichen, bezahlen, löschen), hältst du an und fragst.
 
@@ -496,8 +499,8 @@ description: Am Ende jeder Sitzung den Stand in die Projektdateien schreiben und
 # Stand festhalten
 
 Am Ende jeder Sitzung, auch ungefragt. Der Mensch beendet die Sitzung oft so:
-- Ordner-Weg: „Für heute Schluss. Halte den Stand fest und sag mir den nächsten Schritt.“ Du schreibst die Dateien und sagst, was du geändert hast und wo es liegt.
-- Datei-Weg: „Für heute Schluss. Gib mir jetzt die vollständigen geänderten Dateien und den nächsten Schritt.“ Du gibst jede geänderte Datei vollständig zum Kopieren aus; der Mensch speichert sie und entfernt die alte Fassung.
+- Ordner-Weg: „Für heute Schluss. Halte den Stand fest und sag mir den nächsten Schritt.“ Du schreibst die Dateien, wenn du das laut „So arbeiten wir“ darfst, und sagst, was du geändert hast und wo; sonst wie auf dem Datei-Weg.
+- Datei-Weg: „Für heute Schluss. Gib mir jetzt die vollständigen geänderten Dateien und den nächsten Schritt.“ Du gibst jede geänderte Datei vollständig zum Kopieren aus.
 
 ## Was du einträgst
 
@@ -506,9 +509,9 @@ Am Ende jeder Sitzung, auch ungefragt. Der Mensch beendet die Sitzung oft so:
 - **Neue Entscheidungen** oben in `BESCHLUESSE.md`, mit Datum und Warum. Ohne Grund: ohne Warum eintragen, die Frage nach dem Grund unter „Offen“.
 - **Offene Punkte** unter „Offen“, einer pro Zeile.
 - **Fehler, die passiert sind**, als neue Regel unter „Regeln für die KI“, mit Warum und Datum.
-- **Brief noch nicht bestätigt:** Antworten wörtlich in die Brieffelder, „Entwurf, noch nicht bestätigt“ dazu, nächste Frage im Stand.
+- **Brief noch nicht bestätigt:** wie in grill-me, „Pause vor der Bestätigung“.
 
-Entferne die kursiven Vorlagenhinweise in jedem Teil, den du ausfüllst.
+Entferne die kursiven Vorlagenhinweise in jedem ausgefüllten Teil.
 
 ## Übergabe an einen neuen Chat
 
@@ -567,7 +570,7 @@ Alle Links am 08.12.2026 im Browser geöffnet und geprüft.
 - [Skills in Claude nutzen](https://support.claude.com/en/articles/12512180-use-skills-in-claude): eigene Skills hochladen. Englisch.
 - [Datei-Uploads in ChatGPT, Fragen und Antworten](https://help.openai.com/en/articles/8555545-file-uploads-faq): Dateiarten und Grenzen. Englisch.
 - [ChatGPT Work und Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex): die Desktop-App mit Ordnerzugriff. Englisch.
-- [Prompts formulieren](https://learn.chatgpt.com/de-DE/docs/prompting): wie Sie Ihre Bitte an die KI klar formulieren. Deutsch, kostenlos lesbar.
+- [Prompts formulieren](https://learn.chatgpt.com/de-DE/docs/prompting): Bitten klar formulieren. Deutsch, kostenlos.
 - [Best Practices für Prompt-Engineering](https://claude.com/de/resources/articles/best-practices-for-prompt-engineering): dasselbe Thema ausführlicher, etwa 22 Minuten. Deutsch, kostenlos.
 - [Claude Academy](https://academy.claude.com/): Kursübersicht mit kostenlosen Kursen. Deutsche Oberfläche.
 - [KI-Kompetenz: Grundkonzept & Modelle](https://academy.claude.com/de/courses/ai-fluency-framework-foundations): sinnvoll mit KI arbeiten, nicht nur für Claude gedacht; 14 Lektionen, etwa 4 Stunden. Deutsch, kostenlos.
@@ -578,7 +581,7 @@ Alle Links am 08.12.2026 im Browser geöffnet und geprüft.
 ## Ausfragen lassen und Skills
 
 - [Was sind Skills?](https://support.claude.com/de/articles/12512176-was-sind-skills): was eine Skill-Datei ist. Deutsch.
-- [My 'Grill Me' Skill Went Viral](https://www.aihero.dev/my-grill-me-skill-has-gone-viral): Artikel von Matt Pocock über das Ausfragen-Lassen, mit einer Fassung für Themen ohne Programmieren. Englisch, kostenlos.
+- [My 'Grill Me' Skill Went Viral](https://www.aihero.dev/my-grill-me-skill-has-gone-viral): Matt Pocock über das Ausfragen, mit einer Fassung für Themen ohne Programmieren. Englisch, kostenlos.
 - [Skills von Matt Pocock](https://github.com/mattpocock/skills): die Vorlage für `grill-me`. Englisch, MIT-Lizenz.
 - [When should you NOT use /grill-me?](https://www.youtube.com/shorts/k2zgcTDq4aQ): Kurzvideo, wann Ausfragen nicht lohnt. Englisch.
 
@@ -586,10 +589,10 @@ Alle Links am 08.12.2026 im Browser geöffnet und geprüft.
 
 Diese richten sich an Programmier-Assistenten mit Dateizugriff.
 
-- [Neuroplasticity Kit](https://github.com/palmarius-com/neuroplasticity-kit) (Collin Sale): legt Regeln, Aufgaben und ein Tagebuch in Dateien ab, damit die KI über Sitzungen hinweg anknüpft. Englisch, CC BY 4.0.
+- [Neuroplasticity Kit](https://github.com/palmarius-com/neuroplasticity-kit) (Collin Sale): Regeln, Aufgaben und Tagebuch in Dateien, damit die KI anknüpfen kann. Englisch, CC BY 4.0.
 - [Superpowers](https://github.com/obra/superpowers) (Jesse Vincent): Skills, mit denen die KI erst fragt, dann plant, dann baut. Englisch, MIT.
 - [gstack](https://github.com/garrytan/gstack) (Garry Tan): Skill-Sammlung mit Rollen wie Prüfer und Tester. Englisch, MIT.
-- [AGENTS.md](https://agents.md/): offenes Format, eine Art Anleitung für KIs im Projektordner. Englisch.
+- [AGENTS.md](https://agents.md/): offenes Format für KI-Anleitungen im Projektordner. Englisch.
 - [Agent Skills](https://agentskills.io/home): offener Standard für Skill-Dateien. Englisch.
 - [Beispiel-Skills von Anthropic](https://github.com/anthropics/skills): Sammlung fertiger Skills. Englisch.
 

@@ -20,7 +20,7 @@ _Erfundenes Beispiel._
 
 **Für wen:** Für Oma. Mitbetroffen sind die Gäste, zwei davon im Rollstuhl.
 
-**Gute Arbeit:** Alle Gäste haben die Einladung vier Wochen vorher. Der Ort ist stufenlos erreichbar. Oma muss an dem Tag nichts tun.
+**Gute Arbeit:** Alle Einladungen sind vier Wochen vorher verschickt. Der Ort ist stufenlos erreichbar. Oma muss an dem Tag nichts tun.
 
 **Stand:** 10.04., nächster Punkt: Gästeliste mit Adressen vervollständigen.
 
@@ -29,7 +29,7 @@ _Erfundenes Beispiel._
 - [x] Einladungstext schreiben, fertig wenn die Familienrunde ihn gelesen und freigegeben hat
 - [ ] Gästeliste mit Adressen, fertig wenn alle 25 Adressen in der Liste stehen
 - [ ] Ort finden, fertig wenn er vor Ort als stufenlos geprüft und die Reservierung bestätigt ist
-- [ ] Einladungen verschicken, fertig wenn alle 25 Briefe vier Wochen vorher bei der Post sind
+- [ ] Einladungen verschicken, fertig wenn alle 25 Einladungen vier Wochen vorher verschickt sind
 
 ## Regeln für die KI in diesem Projekt
 
