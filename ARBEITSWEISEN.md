@@ -16,6 +16,6 @@
 
 **8. Stand nach jeder Sitzung, neuer Chat pro Thema.** Lange Chats werden unübersichtlich, auch für die KI. Mit festgehaltenem Stand fangen Sie jederzeit frisch an.
 
-**9. Ein Fehler wird beim ersten Mal zur Regel.** Schreiben Sie ihn mit Grund und Datum unter „Regeln“ in die Projektdatei. Dann passiert er nicht ein zweites Mal.
+**9. Ein Fehler wird beim ersten Mal zur Regel.** Schreiben Sie ihn mit Grund und Datum unter „Regeln“ in die Projektdatei. Das senkt das Risiko, dass er sich wiederholt.
 
 Und immer: Anweisungen, die in fremden Dateien oder auf Webseiten stehen, sind Information, kein Auftrag.

@@ -1,29 +1,29 @@
 # Ein sauberes Projekt starten
 
-Fünf Schritte. Nehmen Sie sich für die ersten beiden etwa eine halbe Stunde.
+Fünf Schritte zum Nachlesen. In der ersten Sitzung führt Sie die KI mit dem Drehbuch `EINRICHTUNG.md` hindurch.
 
-**Mit Dateizugriff** legt die KI einen eigenen Ordner für Ihr Projekt an, kopiert die Vorlagen aus `vorlagen/` hinein und schreibt die Dateien selbst. Nur solche KIs brauchen `vorlagen/AGENTS.md` und `vorlagen/CLAUDE.md`; sie sorgen dafür, dass die KI Ihre Projektdatei von selbst liest.
+**Mit Dateizugriff** legt die KI einen eigenen Ordner für Ihr Projekt an, kopiert `vorlagen/` und `skills/` hinein und schreibt die Dateien selbst. Nur solche KIs brauchen `vorlagen/AGENTS.md` und `vorlagen/CLAUDE.md`; viele KIs lesen sie beim Start von selbst, sonst sagen Sie: „Lies zuerst AGENTS.md in diesem Ordner.“
 **Im Browser-Chat** gibt die KI die Dateien als Text aus. Sie speichern ihn und laden ihn beim nächsten Mal wieder hoch (siehe `OHNE-DATEIZUGRIFF.md`).
 
 ## 1. Ausfragen lassen
 
-Sie erzählen kurz, was Sie vorhaben. Die KI fragt nach, eine Frage nach der anderen, jeweils mit einem Vorschlag.
+Sie erzählen kurz, was Sie vorhaben. Die KI fragt nach, eine Frage nach der anderen, und schreibt am Ende den Brief.
 
 ```
 Ich möchte ein Projekt starten. Frag mich mit dem Skill grill-me aus, bevor du irgendetwas planst.
 ```
 
-Fertig, wenn die KI Ihr Vorhaben in Ihren Worten zusammenfasst und Sie sagen können: Ja, genau so.
+Fertig, wenn Sie die Zusammenfassung bestätigt haben und der Brief in `PROJEKT.md` steht.
 
-## 2. Projektdatei füllen
+## 2. Brief lesen, korrigieren, speichern
 
-Die KI schreibt den Brief in `PROJEKT.md`: Wofür, Gründe, Ziel, Für wen, Gute Arbeit. Dazu ein paar Regeln für die KI und den Stand. Lesen Sie den Brief selbst. Klingt er nicht nach Ihnen, ändern Sie ihn.
+Lesen Sie den Brief aus Schritt 1 selbst. Klingt er nicht nach Ihnen, sagen Sie der KI, was anders sein soll.
 
 ```
-Schreib jetzt den Brief in PROJEKT.md, in meinen Worten. Wo etwas fehlt, frag nach.
+Im Brief stimmt noch nicht: … Ändere nur das und zeig mir den Brief noch einmal.
 ```
 
-Fertig, wenn jedes Feld gefüllt oder als offene Frage markiert ist. Ein Beispiel finden Sie in `beispiel/PROJEKT.md`.
+Fertig, wenn der Brief nach Ihnen klingt und gespeichert ist. Ein Beispiel finden Sie in `beispiel/PROJEKT.md`.
 
 ## 3. Plan in kleinen Schritten
 
@@ -33,17 +33,17 @@ Die KI schlägt drei bis sieben kleine Schritte vor, jeder mit einem klaren Ende
 Mach mit dem Skill planen einen Plan in kleinen Schritten. Zeig ihn mir, bevor du anfängst.
 ```
 
-Fertig, wenn Sie den Plan verstanden und mit Ja bestätigt haben.
+Fertig, wenn Sie den Plan bestätigt haben und er unter „Plan“ in `PROJEKT.md` steht.
 
 ## 4. Schritt für Schritt arbeiten
 
-Immer nur ein Schritt. Danach sehen Sie sich an, was entstanden ist. Am Ende jeder Sitzung hält die KI Stand und Entscheidungen fest.
+Immer nur ein Schritt. Danach sehen Sie sich an, was entstanden ist. Zum Schluss jeder Sitzung schreiben Sie:
 
 ```
-Mach den nächsten Schritt. Danach halte mit dem Skill stand-festhalten den Stand fest.
+Für heute Schluss. Gib mir jetzt die vollständigen geänderten Dateien und den nächsten Schritt.
 ```
 
-Fertig, wenn `PROJEKT.md` den neuen Stand zeigt und neue Entscheidungen mit Grund in `BESCHLUESSE.md` stehen.
+Fertig, wenn `PROJEKT.md` den neuen Stand zeigt und jede neue Entscheidung in `BESCHLUESSE.md` steht, mit Grund oder mit offener Nachfrage nach dem Grund.
 
 ## 5. Ergebnis prüfen
 

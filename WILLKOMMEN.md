@@ -10,7 +10,7 @@ Für Sie, wenn Sie ChatGPT oder Claude schon ein wenig kennen und jetzt etwas Gr
 
 ## Die Idee in einem Bild
 
-Stellen Sie sich eine sehr fleißige Aushilfe vor, die jeden Morgen alles vergessen hat. So ist eine KI: In einem neuen Chat weiß sie nichts mehr vom letzten. Deshalb steht alles Wichtige in wenigen Dateien. Die wichtigste ist die Projektdatei: Wofür ist das Vorhaben, warum haben Sie es begonnen, was soll am Ende da sein, wie weit sind Sie. Diese Dateien geben Sie der KI jedes Mal mit. Dann kann sie dort weitermachen, wo Sie aufgehört haben.
+Stellen Sie sich eine sehr fleißige Aushilfe vor, die jeden Morgen alles vergessen hat. So ähnlich ist eine KI: Verlassen Sie sich in einem neuen Chat nicht auf ihr Gedächtnis, sondern auf Ihren gespeicherten Stand. Deshalb steht alles Wichtige in wenigen Dateien. Die wichtigste ist die Projektdatei: Wofür ist das Vorhaben, warum haben Sie es begonnen, was soll am Ende da sein, wie weit sind Sie. Diese Dateien geben Sie der KI jedes Mal mit. Dann kann sie dort weitermachen, wo Sie aufgehört haben.
 
 ## Was Sie in der ersten halben Stunde tun
 

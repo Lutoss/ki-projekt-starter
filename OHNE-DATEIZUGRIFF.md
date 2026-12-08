@@ -1,14 +1,16 @@
 # Ohne Dateizugriff: ChatGPT oder Claude im Browser
 
-Im Browser kann die KI keine Dateien auf Ihrem Computer lesen oder schreiben. Sie geben ihr die Dateien als Upload und speichern, was sie ausgibt.
+Im Browser kann die KI keine Dateien auf Ihrem Computer lesen oder schreiben. Sie geben ihr Dateien als Upload und speichern, was sie ausgibt.
 
 ## 1. Der einfachste Weg
 
-Laden Sie `kit-in-einer-datei.md` in einen neuen Chat hoch und schreiben Sie dazu:
+Laden Sie `kit-in-einer-datei.md` in einen neuen Chat hoch. Geht kein Upload, öffnen Sie die Datei und fügen Sie ihren Text in den Chat ein. Schreiben Sie dazu:
 
 ```
 Das ist ein Starter-Kit. Geh es mit mir durch.
 ```
+
+Ihre eigenen Dateien `PROJEKT.md` und `BESCHLUESSE.md` entstehen erst im Lauf der Einrichtung. Die KI gibt sie als Text aus; Sie speichern sie unter diesen Namen.
 
 ## 2. Besser auf Dauer: ein Projekt
 
@@ -17,20 +19,26 @@ ChatGPT und Claude bieten „Projekte“ an: einen Bereich mit eigenen Dateien u
 - ChatGPT: https://help.openai.com/de-de/articles/10169521-projects-in-chatgpt
 - Claude: https://support.claude.com/de/articles/9517075-was-sind-projekte
 
-Legen Sie im Projekt drei Dateien ab: `kit-in-einer-datei.md`, Ihre `PROJEKT.md` und Ihre `BESCHLUESSE.md`. Tragen Sie als Projektanweisung ein:
+Legen Sie zuerst `kit-in-einer-datei.md` im Projekt ab, sobald sie da sind auch Ihre `PROJEKT.md` und `BESCHLUESSE.md`. Tragen Sie als Projektanweisung ein:
 
 ```
-Lies zu Beginn jedes Chats PROJEKT.md und BESCHLUESSE.md und halte dich daran.
-Arbeite nach den Regeln aus kit-in-einer-datei.md: einfache Sprache, eine
-Frage pro Nachricht, nichts erfinden, Unbekanntes benennen, kleine Schritte,
-vor Unumkehrbarem anhalten und fragen. Entscheidungen trifft nur der Mensch.
-Gib am Ende jeder Sitzung PROJEKT.md und, falls geändert, BESCHLUESSE.md
-vollständig zum Kopieren aus, mit aktuellem Stand und Datum.
+Lies zu Beginn jedes Chats PROJEKT.md und BESCHLUESSE.md, falls vorhanden,
+und halte dich daran. Arbeite nach den Regeln aus kit-in-einer-datei.md:
+einfache Sprache, eine Frage pro Nachricht, nichts erfinden, Unbekanntes
+benennen, kleine Schritte, vor Unumkehrbarem anhalten und fragen.
+Entscheidungen trifft nur der Mensch. Gib am Ende jeder Sitzung PROJEKT.md
+und, falls geändert, BESCHLUESSE.md vollständig zum Kopieren aus.
 ```
 
 ## 3. Die Pflege
 
-Nach jeder Sitzung gibt die KI die aktualisierte `PROJEKT.md` aus. Speichern Sie den Text als Datei und ersetzen Sie damit die alte im Projekt. Mit `BESCHLUESSE.md` genauso.
+Zum Schluss jeder Sitzung schreiben Sie:
+
+```
+Für heute Schluss. Gib mir jetzt die vollständigen geänderten Dateien und den nächsten Schritt.
+```
+
+Speichern Sie die ausgegebenen Dateien und ersetzen Sie damit die alten im Projekt.
 
 ## 4. Ohne Projektfunktion
 

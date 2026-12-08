@@ -2,6 +2,14 @@
 
 _Hinweis an die KI: Schreib den Brief in den Worten des Menschen und glätte ihn nicht. Fehlt ein Feld, frag nach, statt selbst etwas zu ergänzen, und trag ein: `offen: <Frage>, gefragt am <Datum>`._
 
+**Einrichtung:** _Station 0 von 6 erledigt (siehe EINRICHTUNG.md im Kit), später „abgeschlossen am <Datum>“._
+
+## So arbeiten wir
+
+- **Anrede und Name:** _Sie oder Du, Name_
+- **KI und Weg:** _welche KI; mit Ordner auf dem Rechner oder im Browser-Chat_
+- **Was die KI allein darf:** _nur vorschlagen / Dateien im Projektordner anlegen und ändern / mehr. Unumkehrbares immer nur nach Ja._
+
 ## Brief
 
 **Wofür:** _Was das Projekt löst oder bringt, in ein, zwei Sätzen._
@@ -14,13 +22,19 @@ _Hinweis an die KI: Schreib den Brief in den Worten des Menschen und glätte ihn
 
 **Gute Arbeit:** _Zwei, drei Merkmale, die man prüfen kann._
 
-**Stand:** _Datum, dann der nächste Schritt._
+**Stand:** _Datum, dann der nächste offene Punkt aus dem Plan._
+
+## Plan
+
+_Kurze Liste, erledigte Schritte abgehakt._
+
+- [ ] _Schritt, fertig wenn …_
 
 ## Regeln für die KI in diesem Projekt
 
 _Vorschlag zum Start, ändern Sie ihn ruhig._
 
-- Eine Frage pro Nachricht, mit einem eigenen Vorschlag.
+- Eine Frage pro Nachricht.
 - Nichts erfinden; Unbekanntes als offen benennen.
 - Immer nur ein Schritt, danach zeigen, was entstanden ist.
 - Vor Senden, Veröffentlichen, Bezahlen oder Löschen anhalten und fragen.

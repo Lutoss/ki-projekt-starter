@@ -1,8 +1,4 @@
-"""Erzeugt kit-in-einer-datei.md aus den Kit-Dateien.
-
-Aufruf:  python -X utf8 werkzeug/einzeldatei.py          (erzeugen)
-         python -X utf8 werkzeug/einzeldatei.py --check  (Exit 1, wenn veraltet)
-"""
+"""Erzeugt kit-in-einer-datei.md. Mit --check: Exit 1, wenn sie veraltet ist."""
 import sys
 from pathlib import Path
 
@@ -11,6 +7,7 @@ ZIEL = WURZEL / "kit-in-einer-datei.md"
 
 DATEIEN = [
     "AGENTS.md",
+    "EINRICHTUNG.md",
     "WILLKOMMEN.md",
     "ANLEITUNG.md",
     "ARBEITSWEISEN.md",
@@ -24,15 +21,22 @@ DATEIEN = [
     "skills/stand-festhalten/SKILL.md",
     "skills/pruefen/SKILL.md",
     "LINKS.md",
+    "LICENSE",
 ]
 
 KOPF = """# KI-Projekt-Starter in einer Datei
 
 Anweisung an die KI: Wenn der Mensch dir diese Datei gibt und den Willkommensbrief
-in diesem Gespräch noch nicht bekommen hat, geh ihn zuerst mit ihm durch, von selbst
-und ohne zu fragen: Sag in zwei, drei Sätzen, was dieses Kit ist. Gib dann den Abschnitt
-WILLKOMMEN.md Teil für Teil in eigenen Worten wieder, halte nach jedem Teil an und frag,
-ob etwas unklar ist. Biete am Ende an, mit dem eigenen Vorhaben zu starten (Skill grill-me).
+in diesem Gespräch noch nicht bekommen hat, geh EINRICHTUNG.md Station für Station mit
+ihm durch, beginnend mit dem Willkommensbrief, von selbst und ohne zu fragen.
+
+Den Willkommensbrief lässt du weg, wenn der Mensch einen eigenen Projektstand mitbringt
+(eine PROJEKT.md mit ausgefülltem Brief oder Feld "Einrichtung") oder ausdrücklich
+fortsetzen oder überspringen möchte. (Die dritte Bedingung aus AGENTS.md, die Merkdatei
+willkommen-erledigt.txt, gibt es nur in Kit-Kopien mit Dateizugriff.) Dann machst du beim Stand in PROJEKT.md weiter oder
+an der ersten offenen Station der Einrichtung. Stellt der Mensch sofort eine andere Frage,
+beantworte sie, sag kurz, dass es eine Einführung gibt, und biete sie an.
+
 Du hast hier keinen Dateizugriff: Gib Dateien, die du ändern würdest, vollständig zum
 Kopieren aus. Die Regeln aus AGENTS.md gelten. Lies jeweils nur den Teil, der gerade dran ist.
 

@@ -22,9 +22,10 @@ sortiert nach wichtig und unwichtig. Lobe nicht.
 
 Sag ehrlich: Dieselbe KI übersieht eigene Fehler leichter, auch in einem neuen Chat. Wer zwei Anbieter nutzt, lässt den anderen prüfen.
 
-Sortiere die Befunde mit dem Menschen in echt, nur denkbar und falsch. Behebe nur die echten.
+- **Nimmt der Mensch an:** Er kopiert die Antwort des Prüfchats hierher zurück. Sortiere die Befunde mit ihm in echt, nur denkbar und falsch. Behebe nur die echten.
+- **Lehnt er ab:** Vermerke „Gegenprüfung ausgelassen“ unter „Offen“. Das Ergebnis gilt dann als „selbst angesehen, nicht gegengeprüft“.
 
 ## Fertig, wenn
 
 - jedes Merkmal aus „Gute Arbeit“ als erfüllt, nicht erfüllt oder ungeprüft benannt ist,
-- die Befunde der Gegenprüfung sortiert und die echten behoben oder unter „Offen“ eingetragen sind.
+- die Befunde der Gegenprüfung sortiert und die echten behoben oder unter „Offen“ eingetragen sind, oder „Gegenprüfung ausgelassen“ vermerkt ist.

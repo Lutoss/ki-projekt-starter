@@ -5,11 +5,11 @@ Alle Links am 08.12.2026 im Browser geöffnet und geprüft.
 ## Offizielle Hilfe und Gratis-Kurse
 
 - [Projekte in ChatGPT](https://help.openai.com/de-de/articles/10169521-projects-in-chatgpt): wie Projekte bei ChatGPT funktionieren. Deutsch, Hilfeseite.
-- [Was sind Projekte?](https://support.claude.com/de/articles/9517075-was-sind-projekte): dasselbe für Claude; kostenlose Konten haben höchstens fünf Projekte. Deutsch, Hilfeseite.
+- [Was sind Projekte?](https://support.claude.com/de/articles/9517075-was-sind-projekte): dasselbe für Claude; Umfang je nach Tarif, siehe Hilfeseite. Deutsch, Hilfeseite.
 - [Prompts formulieren](https://learn.chatgpt.com/de-DE/docs/prompting): wie Sie Ihre Bitte an die KI klar formulieren. Deutsch, kostenlos lesbar.
 - [Best Practices für Prompt-Engineering](https://claude.com/de/resources/articles/best-practices-for-prompt-engineering): dasselbe Thema ausführlicher, etwa 22 Minuten. Deutsch, kostenlos.
 - [Claude Academy](https://academy.claude.com/): Kursübersicht mit kostenlosen Kursen. Deutsche Oberfläche.
-- [KI-Kompetenz: Grundkonzept & Modelle](https://academy.claude.com/de/courses/ai-fluency-framework-foundations): sinnvoll mit KI arbeiten, gilt für jede KI; 14 Lektionen, etwa 4 Stunden. Deutsch, kostenlos.
+- [KI-Kompetenz: Grundkonzept & Modelle](https://academy.claude.com/de/courses/ai-fluency-framework-foundations): sinnvoll mit KI arbeiten, nicht nur für Claude gedacht; 14 Lektionen, etwa 4 Stunden. Deutsch, kostenlos.
 - [Claude 101](https://academy.claude.com/de/courses/claude-101): Einstieg in Claude. Deutsch; braucht ein Claude-Konto, das kostenlose genügt, manche Funktionen nur mit Bezahlplan.
 - [OpenAI Academy](https://academy.openai.com/pages/courses): Kursübersicht von OpenAI. Englisch; laut OpenAI kostenlos, ChatGPT-Konto nötig.
 - [AI Foundations](https://academy.openai.com/public/courses/ai-foundations-dnq5w): Grundlagenkurs, etwa 70 Minuten, ohne technische Vorkenntnisse. Englisch.

@@ -2,6 +2,14 @@
 
 _Erfundenes Beispiel._
 
+**Einrichtung:** abgeschlossen am 03.04.
+
+## So arbeiten wir
+
+- **Anrede und Name:** Du, Petra
+- **KI und Weg:** Browser-Chat, mit Projekt beim Anbieter
+- **Was die KI allein darf:** nur vorschlagen
+
 ## Brief
 
 **Wofür:** Oma soll einen Tag haben, an dem die ganze Familie für sie da ist, ohne dass sie selbst etwas organisieren muss.
@@ -14,11 +22,18 @@ _Erfundenes Beispiel._
 
 **Gute Arbeit:** Alle Gäste haben die Einladung vier Wochen vorher. Der Ort ist stufenlos erreichbar. Oma muss an dem Tag nichts tun.
 
-**Stand:** 10.04., Einladungstext steht. Nächster Schritt: Gästeliste mit Adressen vervollständigen.
+**Stand:** 10.04., nächster Punkt: Gästeliste mit Adressen vervollständigen.
+
+## Plan
+
+- [x] Einladungstext schreiben
+- [ ] Gästeliste mit Adressen, fertig wenn alle 25 Adressen stehen
+- [ ] Ort finden, fertig wenn er stufenlos erreichbar und reserviert ist
+- [ ] Einladungen verschicken
 
 ## Regeln für die KI in diesem Projekt
 
-- Eine Frage pro Nachricht, mit einem eigenen Vorschlag.
+- Eine Frage pro Nachricht.
 - Keine Restaurants vorschlagen, ohne zu sagen, dass Barrierefreiheit selbst zu prüfen ist (10.04.: Die KI hatte ein Lokal „barrierefrei“ genannt, das Stufen hat).
 
 ## Wörterliste
@@ -27,4 +42,4 @@ _Erfundenes Beispiel._
 
 ## Offen
 
-- Fotobuch: Wer sammelt die Bilder? offen, gefragt am 10.04.
+- offen: Wer sammelt die Bilder für das Fotobuch?, gefragt am 10.04.
