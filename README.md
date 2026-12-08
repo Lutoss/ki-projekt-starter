@@ -10,27 +10,37 @@ Für Erwachsene ohne Programmierkenntnisse, die ChatGPT oder Claude nutzen und e
 
 ## So starten Sie
 
-**Weg 1: Ihre KI kann auf Dateien zugreifen** (zum Beispiel Claude Code, Codex oder Claude am Computer mit freigegebenem Ordner). Schreiben Sie ihr:
+Für beide Wege gilt derselbe Startsatz:
 
 ```
-Lad dir https://github.com/KONTO/ki-projekt-starter herunter und geh es mit mir durch.
+Lade https://github.com/KONTO/ki-projekt-starter herunter. Lies dort zuerst die Datei AGENTS.md und geh das Kit mit mir durch.
 ```
 
-**Weg 2: Sie nutzen ChatGPT oder Claude im Browser.** Laden Sie die Datei [kit-in-einer-datei.md](kit-in-einer-datei.md) herunter: Auf GitHub die Datei öffnen und auf die Schaltfläche zum Herunterladen der Rohdatei klicken. Laden Sie sie in einem neuen Chat hoch (geht das nicht, fügen Sie ihren Text ein) und schreiben Sie dazu:
+### Weg A: Mit Claude Cowork
 
-```
-Das ist ein Starter-Kit. Geh es mit mir durch.
-```
+1. Öffnen Sie die Claude-Desktop-App und wechseln Sie zu Cowork (nur in bezahlten Tarifen).
+2. Legen Sie einen leeren Ordner an, zum Beispiel „KI-Projekte“, und wählen Sie ihn beim Start einer Aufgabe aus. Das Kit landet in diesem Ordner, Ihr eigenes Projekt später in einem zweiten Unterordner.
+3. Fügen Sie den Startsatz ein.
 
-Ihre eigenen Projektdateien entstehen danach im Gespräch. Einzelheiten stehen in [OHNE-DATEIZUGRIFF.md](OHNE-DATEIZUGRIFF.md).
+Einzelheiten: [COWORK.md](COWORK.md).
+
+### Weg B: Mit der ChatGPT-App
+
+1. Öffnen Sie die ChatGPT-Desktop-App und wählen Sie den Bereich „Work“ (wenn Ihr Tarif ihn enthält).
+2. Öffnen Sie dort einen leeren Ordner, zum Beispiel „KI-Projekte“.
+3. Fügen Sie den Startsatz ein. Danach läuft es wie bei Cowork.
+
+Ohne „Work“, im Web oder am Handy: Laden Sie [kit-in-einer-datei.md](kit-in-einer-datei.md) selbst herunter (auf GitHub die Datei öffnen, Rohdatei herunterladen) und in einen Chat oder ein Projekt hoch. Einzelheiten: [CHATGPT.md](CHATGPT.md).
+
+Andere Werkzeuge mit Ordnerzugriff (zum Beispiel Claude Code oder Codex) funktionieren wie Weg A, andere Chats im Browser wie der Datei-Weg.
 
 ## Was drin ist
 
 - [WILLKOMMEN.md](WILLKOMMEN.md): der Willkommensbrief, mit dem alles beginnt
-- [EINRICHTUNG.md](EINRICHTUNG.md): das Drehbuch, mit dem die KI Sie durch die erste Sitzung führt
+- [EINRICHTUNG.md](EINRICHTUNG.md): das Drehbuch der KI für die erste Sitzung
 - [ANLEITUNG.md](ANLEITUNG.md): ein Projekt in fünf Schritten starten
 - [ARBEITSWEISEN.md](ARBEITSWEISEN.md): neun Gewohnheiten für gute Arbeit mit einer KI
-- [OHNE-DATEIZUGRIFF.md](OHNE-DATEIZUGRIFF.md): so geht es im Browser
+- [COWORK.md](COWORK.md) und [CHATGPT.md](CHATGPT.md): die beiden Wege im Einzelnen
 - [LINKS.md](LINKS.md): geprüfte Links zum Weiterlernen
 - `vorlagen/`: leere Dateien für Ihr eigenes Projekt
 - `beispiel/`: ein ausgefülltes, erfundenes Beispiel
@@ -41,7 +51,7 @@ Ihre eigenen Projektdateien entstehen danach im Gespräch. Einzelheiten stehen i
 
 ## Was es nicht ist
 
-Kein Kurs, keine Software und kein Ersatz für Ihr eigenes Urteil. Es macht die KI nicht fehlerfrei. Es sorgt nur dafür, dass Sie und die KI ordentlich anfangen und nichts Wichtiges vergessen.
+Kein Kurs, keine Software und kein Ersatz für Ihr eigenes Urteil. Es macht die KI nicht fehlerfrei, sondern hilft nur, ordentlich anzufangen.
 
 ## Lizenz
 

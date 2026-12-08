@@ -7,13 +7,13 @@ description: Ein Ergebnis gegen „Gute Arbeit“ aus dem Brief prüfen und eine
 
 ## Selbst prüfen
 
-- Sieh dir das echte Ergebnis an oder probier es aus. Eine Beschreibung davon genügt nicht.
-- Prüf jedes Merkmal aus „Gute Arbeit“ im Brief einzeln.
-- Sag nur so viel, wie der Beleg trägt: „geprüft“, wenn du es gesehen oder ausprobiert hast, sonst „erstellt, aber ungeprüft“.
+- Sieh dir das echte Ergebnis an oder probier es aus, nicht nur eine Beschreibung.
+- Prüf jedes Merkmal aus „Gute Arbeit“ einzeln.
+- Sag nur so viel, wie der Beleg trägt: „geprüft“ oder „erstellt, aber ungeprüft“.
 
 ## Gegenprüfung
 
-Wer etwas gebaut hat, übersieht eigene Fehler. Schlag dem Menschen vor, einen neuen Chat zu öffnen und dort nur das Ergebnis und den Brief hineinzugeben, nicht den bisherigen Verlauf. Dazu dieser Auftrag:
+Schlag dem Menschen vor, einen neuen Chat zu öffnen und dort nur Ergebnis und Brief hineinzugeben, nicht den Verlauf, mit diesem Auftrag:
 
 ```
 Prüf dieses Ergebnis gegen den Brief. Such Fehler, Lücken und Unbelegtes,
@@ -28,4 +28,4 @@ Sag ehrlich: Dieselbe KI übersieht eigene Fehler leichter, auch in einem neuen 
 ## Fertig, wenn
 
 - jedes Merkmal aus „Gute Arbeit“ als erfüllt, nicht erfüllt oder ungeprüft benannt ist,
-- die Befunde der Gegenprüfung sortiert und die echten behoben oder unter „Offen“ eingetragen sind, oder „Gegenprüfung ausgelassen“ vermerkt ist.
+- die echten Befunde behoben oder unter „Offen“ stehen, oder „Gegenprüfung ausgelassen“ vermerkt ist.

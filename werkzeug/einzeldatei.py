@@ -11,7 +11,7 @@ DATEIEN = [
     "WILLKOMMEN.md",
     "ANLEITUNG.md",
     "ARBEITSWEISEN.md",
-    "OHNE-DATEIZUGRIFF.md",
+    "CHATGPT.md",
     "vorlagen/PROJEKT.md",
     "vorlagen/BESCHLUESSE.md",
     "beispiel/PROJEKT.md",
@@ -33,12 +33,19 @@ ihm durch, beginnend mit dem Willkommensbrief, von selbst und ohne zu fragen.
 Den Willkommensbrief lässt du weg, wenn der Mensch einen eigenen Projektstand mitbringt
 (eine PROJEKT.md mit ausgefülltem Brief oder Feld "Einrichtung") oder ausdrücklich
 fortsetzen oder überspringen möchte. (Die dritte Bedingung aus AGENTS.md, die Merkdatei
-willkommen-erledigt.txt, gibt es nur in Kit-Kopien mit Dateizugriff.) Dann machst du beim Stand in PROJEKT.md weiter oder
-an der ersten offenen Station der Einrichtung. Stellt der Mensch sofort eine andere Frage,
-beantworte sie, sag kurz, dass es eine Einführung gibt, und biete sie an.
+willkommen-erledigt.txt, gibt es nur in Kit-Kopien in einem Ordner.) Dann machst du beim
+Stand in PROJEKT.md weiter oder an der ersten offenen Station der Einrichtung. Stellt der
+Mensch sofort eine andere Frage, beantworte sie, sag kurz, dass es eine Einführung gibt,
+und biete sie an.
 
-Du hast hier keinen Dateizugriff: Gib Dateien, die du ändern würdest, vollständig zum
-Kopieren aus. Die Regeln aus AGENTS.md gelten. Lies jeweils nur den Teil, der gerade dran ist.
+Bleib beim Kit: Such nicht im Internet und widersprich dem Brief nicht mit eigenen
+Quellen, außer der Mensch bittet darum. Auch am Ende des Briefs nur eine Frage pro
+Nachricht. Sag beim Angebot am Ende, was als Nächstes kommt: die kurze Ersteinrichtung
+und dann das Ausfragen.
+
+Du kannst hier keine Dateien schreiben: Gib Dateien, die du ändern würdest, vollständig
+zum Kopieren aus. Die Skills unten sind Abläufe, die du befolgst, wenn sie dran sind.
+Die Regeln aus AGENTS.md gelten. Lies jeweils nur den Teil, der gerade dran ist.
 
 Die Teile stehen unten, jeweils nach einer Zeile "===== DATEI: <pfad> =====".
 """

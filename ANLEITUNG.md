@@ -2,8 +2,8 @@
 
 Fünf Schritte zum Nachlesen. In der ersten Sitzung führt Sie die KI mit dem Drehbuch `EINRICHTUNG.md` hindurch.
 
-**Mit Dateizugriff** legt die KI einen eigenen Ordner für Ihr Projekt an, kopiert `vorlagen/` und `skills/` hinein und schreibt die Dateien selbst. Nur solche KIs brauchen `vorlagen/AGENTS.md` und `vorlagen/CLAUDE.md`; viele KIs lesen sie beim Start von selbst, sonst sagen Sie: „Lies zuerst AGENTS.md in diesem Ordner.“
-**Im Browser-Chat** gibt die KI die Dateien als Text aus. Sie speichern ihn und laden ihn beim nächsten Mal wieder hoch (siehe `OHNE-DATEIZUGRIFF.md`).
+**Mit Ordner (Cowork oder ChatGPT mit „Work“)** legt die KI einen Unterordner für Ihr Projekt an, kopiert `vorlagen/` und `skills/` hinein und schreibt die Dateien selbst (`COWORK.md`). Nur dort braucht es `vorlagen/AGENTS.md` und `vorlagen/CLAUDE.md`; nennen Sie die Dateien trotzdem im Startsatz.
+**Ohne Ordner** gibt die KI die Dateien als Text aus, und Sie speichern sie (`CHATGPT.md`).
 
 ## 1. Ausfragen lassen
 

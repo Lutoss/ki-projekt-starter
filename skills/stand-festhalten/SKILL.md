@@ -5,7 +5,7 @@ description: Am Ende jeder Sitzung Stand, Plan, Entscheidungen, offene Punkte un
 
 # Stand festhalten
 
-Am Ende jeder Sitzung, auch ungefragt. Im Browser beendet der Mensch die Sitzung oft mit:
+Am Ende jeder Sitzung, auch ungefragt. Ohne Ordner beendet der Mensch die Sitzung oft mit:
 
 ```
 Für heute Schluss. Gib mir jetzt die vollständigen geänderten Dateien und den nächsten Schritt.
@@ -19,7 +19,7 @@ Für heute Schluss. Gib mir jetzt die vollständigen geänderten Dateien und den
 - **Offene Punkte** unter „Offen“, einer pro Zeile.
 - **Fehler, die passiert sind**, als neue Regel unter „Regeln für die KI“, mit Warum und Datum.
 
-Ohne Dateizugriff gibst du jede geänderte Datei vollständig zum Kopieren aus.
+Ohne Ordner gibst du jede geänderte Datei vollständig zum Kopieren aus; der Mensch speichert sie im Projekt und entfernt die alte Fassung.
 
 ## Übergabe an einen neuen Chat
 

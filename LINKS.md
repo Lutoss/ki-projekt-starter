@@ -4,8 +4,12 @@ Alle Links am 08.12.2026 im Browser geöffnet und geprüft.
 
 ## Offizielle Hilfe und Gratis-Kurse
 
-- [Projekte in ChatGPT](https://help.openai.com/de-de/articles/10169521-projects-in-chatgpt): wie Projekte bei ChatGPT funktionieren. Deutsch, Hilfeseite.
-- [Was sind Projekte?](https://support.claude.com/de/articles/9517075-was-sind-projekte): dasselbe für Claude; Umfang je nach Tarif, siehe Hilfeseite. Deutsch, Hilfeseite.
+- [Projekte in ChatGPT](https://help.openai.com/de-de/articles/10169521-projects-in-chatgpt): Projekte bei ChatGPT. Deutsch.
+- [Was sind Projekte?](https://support.claude.com/de/articles/9517075-was-sind-projekte): dasselbe für Claude; Umfang je nach Tarif. Deutsch.
+- [Erste Schritte mit Claude Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork): Voraussetzungen und Ordner verbinden. Englisch.
+- [Skills in Claude nutzen](https://support.claude.com/en/articles/12512180-use-skills-in-claude): eigene Skills hochladen. Englisch.
+- [Datei-Uploads in ChatGPT, Fragen und Antworten](https://help.openai.com/en/articles/8555545-file-uploads-faq): Dateiarten und Grenzen. Englisch.
+- [ChatGPT Work und Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex): die Desktop-App mit Ordnerzugriff. Englisch.
 - [Prompts formulieren](https://learn.chatgpt.com/de-DE/docs/prompting): wie Sie Ihre Bitte an die KI klar formulieren. Deutsch, kostenlos lesbar.
 - [Best Practices für Prompt-Engineering](https://claude.com/de/resources/articles/best-practices-for-prompt-engineering): dasselbe Thema ausführlicher, etwa 22 Minuten. Deutsch, kostenlos.
 - [Claude Academy](https://academy.claude.com/): Kursübersicht mit kostenlosen Kursen. Deutsche Oberfläche.
@@ -16,7 +20,7 @@ Alle Links am 08.12.2026 im Browser geöffnet und geprüft.
 
 ## Ausfragen lassen und Skills
 
-- [Was sind Skills?](https://support.claude.com/de/articles/12512176-was-sind-skills): was eine Skill-Datei ist. Deutsch, Hilfeseite.
+- [Was sind Skills?](https://support.claude.com/de/articles/12512176-was-sind-skills): was eine Skill-Datei ist. Deutsch.
 - [My 'Grill Me' Skill Went Viral](https://www.aihero.dev/my-grill-me-skill-has-gone-viral): Artikel von Matt Pocock über das Ausfragen-Lassen, mit einer Fassung für Themen ohne Programmieren. Englisch, kostenlos.
 - [Skills von Matt Pocock](https://github.com/mattpocock/skills): die Vorlage für `grill-me`. Englisch, MIT-Lizenz.
 - [When should you NOT use /grill-me?](https://www.youtube.com/shorts/k2zgcTDq4aQ): Kurzvideo, wann Ausfragen nicht lohnt. Englisch.

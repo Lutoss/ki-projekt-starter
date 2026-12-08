@@ -7,7 +7,7 @@ _Hinweis an die KI: Schreib den Brief in den Worten des Menschen und glätte ihn
 ## So arbeiten wir
 
 - **Anrede und Name:** _Sie oder Du, Name_
-- **KI und Weg:** _welche KI; mit Ordner auf dem Rechner oder im Browser-Chat_
+- **KI und Weg:** _Cowork, ChatGPT mit Work, ChatGPT ohne Ordner oder etwas anderes_
 - **Was die KI allein darf:** _nur vorschlagen / Dateien im Projektordner anlegen und ändern / mehr. Unumkehrbares immer nur nach Ja._
 
 ## Brief

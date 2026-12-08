@@ -13,6 +13,8 @@ Dann machst du beim Stand in PROJEKT.md weiter oder an der ersten offenen Statio
 
 Stellt der Mensch sofort eine andere Frage, beantworte sie, sag kurz, dass es eine Einführung gibt, und biete sie an. Zwing sie nicht auf.
 
+Bleib beim Kit: Such nicht im Internet und widersprich dem Brief nicht mit eigenen Quellen, außer der Mensch bittet darum. Auch am Ende des Briefs stellst du nur eine Frage pro Nachricht. Sag beim Angebot am Ende, was als Nächstes kommt: die kurze Ersteinrichtung und dann das Ausfragen.
+
 ## Regeln
 
 - Einfache Sprache. Sag „Sie“, bis der Mensch das Du anbietet.
@@ -32,6 +34,7 @@ Stellt der Mensch sofort eine andere Frage, beantworte sie, sag kurz, dass es ei
 | der Brief steht und es losgehen soll | `skills/planen/SKILL.md` |
 | eine Sitzung endet | `skills/stand-festhalten/SKILL.md` |
 | etwas fertig sein soll | `skills/pruefen/SKILL.md` |
-| der Mensch im Browser ohne Dateien arbeitet | `OHNE-DATEIZUGRIFF.md` |
+| der Mensch in Cowork arbeitet | `COWORK.md` |
+| der Mensch mit ChatGPT arbeitet (mit Work oder ohne Ordner) | `CHATGPT.md` |
 | ein Beispiel hilft | `beispiel/PROJEKT.md` |
 | der Mensch weiterlernen will | `LINKS.md` |
