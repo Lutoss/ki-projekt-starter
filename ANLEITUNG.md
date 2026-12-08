@@ -37,7 +37,13 @@ Fertig, wenn Sie den Plan bestätigt haben und er unter „Plan“ in `PROJEKT.m
 
 ## 4. Schritt für Schritt arbeiten
 
-Immer nur ein Schritt. Danach sehen Sie sich an, was entstanden ist. Zum Schluss jeder Sitzung schreiben Sie:
+Immer nur ein Schritt. Danach sehen Sie sich an, was entstanden ist. Zum Schluss jeder Sitzung schreiben Sie mit Ordner:
+
+```
+Für heute Schluss. Halte den Stand fest und sag mir den nächsten Schritt.
+```
+
+Ohne Ordner:
 
 ```
 Für heute Schluss. Gib mir jetzt die vollständigen geänderten Dateien und den nächsten Schritt.

@@ -14,7 +14,7 @@ Stellen Sie sich eine sehr fleißige Aushilfe vor, die jeden Morgen alles verges
 
 ## Was Sie in der ersten halben Stunde tun
 
-1. Sie lassen sich von der KI zu Ihrem Vorhaben ausfragen. Sie stellt eine Frage nach der anderen und macht zu jeder einen Vorschlag. Nicken Sie nicht nur ab: Widersprechen ist ausdrücklich erwünscht.
+1. Sie lassen sich von der KI zu Ihrem Vorhaben ausfragen. Sie stellt eine Frage nach der anderen. Bei Wahlmöglichkeiten macht sie einen Vorschlag. Nicken Sie nicht nur ab: Widersprechen ist ausdrücklich erwünscht.
 2. Aus Ihren Antworten entsteht die Projektdatei, in Ihren eigenen Worten.
 3. Sie machen gemeinsam einen ersten kleinen Schritt und sehen sich das Ergebnis an.
 

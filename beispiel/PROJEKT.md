@@ -26,10 +26,10 @@ _Erfundenes Beispiel._
 
 ## Plan
 
-- [x] Einladungstext schreiben
-- [ ] Gästeliste mit Adressen, fertig wenn alle 25 Adressen stehen
-- [ ] Ort finden, fertig wenn er stufenlos erreichbar und reserviert ist
-- [ ] Einladungen verschicken
+- [x] Einladungstext schreiben, fertig wenn die Familienrunde ihn gelesen und freigegeben hat
+- [ ] Gästeliste mit Adressen, fertig wenn alle 25 Adressen in der Liste stehen
+- [ ] Ort finden, fertig wenn er vor Ort als stufenlos geprüft und die Reservierung bestätigt ist
+- [ ] Einladungen verschicken, fertig wenn alle 25 Briefe vier Wochen vorher bei der Post sind
 
 ## Regeln für die KI in diesem Projekt
 

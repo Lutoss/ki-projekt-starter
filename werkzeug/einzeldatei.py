@@ -26,28 +26,20 @@ DATEIEN = [
 
 KOPF = """# KI-Projekt-Starter in einer Datei
 
-Anweisung an die KI: Wenn der Mensch dir diese Datei gibt und den Willkommensbrief
-in diesem Gespräch noch nicht bekommen hat, geh EINRICHTUNG.md Station für Station mit
-ihm durch, beginnend mit dem Willkommensbrief, von selbst und ohne zu fragen.
+Anweisung an die KI: Sag "Sie", bis der Mensch die Anrede gewählt hat.
 
-Den Willkommensbrief lässt du weg, wenn der Mensch einen eigenen Projektstand mitbringt
-(eine PROJEKT.md mit ausgefülltem Brief oder Feld "Einrichtung") oder ausdrücklich
-fortsetzen oder überspringen möchte. (Die dritte Bedingung aus AGENTS.md, die Merkdatei
-willkommen-erledigt.txt, gibt es nur in Kit-Kopien in einem Ordner.) Dann machst du beim
-Stand in PROJEKT.md weiter oder an der ersten offenen Station der Einrichtung. Stellt der
-Mensch sofort eine andere Frage, beantworte sie, sag kurz, dass es eine Einführung gibt,
-und biete sie an.
+Wenn der Mensch dir diese Datei gibt und den Willkommensbrief in diesem Gespräch noch
+nicht bekommen hat, geh EINRICHTUNG.md Station für Station mit ihm durch, beginnend mit
+dem Willkommensbrief, von selbst und ohne zu fragen. Sprich gleich mit dem Menschen,
+nicht über diese Datei oder deine Anweisungen.
 
-Bleib beim Kit: Such nicht im Internet und widersprich dem Brief nicht mit eigenen
-Quellen, außer der Mensch bittet darum. Auch am Ende des Briefs nur eine Frage pro
-Nachricht. Sag beim Angebot am Ende, was als Nächstes kommt: die kurze Ersteinrichtung
-und dann das Ausfragen.
+Wann der Brief entfällt, wie du überspringst und wie du den Brief wiedergibst, steht im
+Abschnitt Erstkontakt von AGENTS.md gleich unten; er gilt hier genauso. Die Merkdatei
+willkommen-erledigt.txt gibt es hier nicht, nur in Kit-Kopien in einem Ordner.
 
 Du kannst hier keine Dateien schreiben: Gib Dateien, die du ändern würdest, vollständig
 zum Kopieren aus. Die Skills unten sind Abläufe, die du befolgst, wenn sie dran sind.
-Die Regeln aus AGENTS.md gelten. Lies jeweils nur den Teil, der gerade dran ist.
-
-Die Teile stehen unten, jeweils nach einer Zeile "===== DATEI: <pfad> =====".
+Jeder Teil beginnt mit einer Zeile "===== DATEI: <pfad> =====".
 """
 
 

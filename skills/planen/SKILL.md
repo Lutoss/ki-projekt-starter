@@ -1,6 +1,6 @@
 ---
 name: planen
-description: Aus dem fertigen Brief einen Plan in kleinen Schritten machen und ihn Schritt für Schritt abarbeiten. Nutzen, wenn der Brief in PROJEKT.md steht und die Arbeit beginnen soll.
+description: Aus dem fertigen Brief einen Plan in kleinen Schritten machen und abarbeiten. Nutzen, wenn der Brief in PROJEKT.md steht.
 ---
 
 # Erst planen, dann Schritt für Schritt

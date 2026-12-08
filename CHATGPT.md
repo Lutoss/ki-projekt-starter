@@ -12,7 +12,13 @@ Laut OpenAI-Hilfe kann „Work“ in der Desktop-App einen Ordner öffnen, wenn 
 Lade https://github.com/KONTO/ki-projekt-starter herunter. Lies dort zuerst die Datei AGENTS.md und geh das Kit mit mir durch.
 ```
 
-Danach läuft es wie bei Cowork (`COWORK.md`), auch beim nächsten Mal.
+Klappt das Herunterladen nicht, laden Sie das Kit selbst: auf GitHub die grüne Schaltfläche „Code“, dann „Download ZIP“. Entpacken Sie es in Ihren Ordner und schreiben Sie:
+
+```
+Das Kit liegt in diesem Ordner im entpackten Kit-Ordner. Lies dort zuerst die Datei AGENTS.md und geh das Kit mit mir durch.
+```
+
+Danach läuft es wie bei Cowork (`COWORK.md`), auch Sitzungsende und nächstes Mal.
 
 ## Ohne Ordner: Chat oder Projekt
 
@@ -42,8 +48,8 @@ Ihre Dateien `PROJEKT.md` und `BESCHLUESSE.md` entstehen erst im Lauf der Einric
 Für heute Schluss. Gib mir jetzt die vollständigen geänderten Dateien und den nächsten Schritt.
 ```
 
-ChatGPT ersetzt Projektdateien nicht selbst. Fügen Sie die Antwort den Projektquellen hinzu, falls angeboten, sonst als Datei speichern und hochladen. Die alte Fassung entfernen.
+ChatGPT ersetzt Projektdateien nicht selbst: Antwort den Projektquellen hinzufügen, falls angeboten, sonst als Datei speichern und hochladen, alte Fassung entfernen. Nächstes Mal im Projekt: „Mach beim Stand in PROJEKT.md weiter.“ Ohne Projekt geben Sie Kit-Datei, PROJEKT.md und BESCHLUESSE.md in den neuen Chat, dann derselbe Satz.
 
-**Gratis-Tarif.** Laut OpenAI-Hilfe (Stand 08.12.2026): 5 Dateien je Projekt, 3 Datei-Uploads pro Tag. Reicht das nicht, fügen Sie Ihren Stand als Text in den nächsten Chat ein. Quelle: https://help.openai.com/en/articles/8555545-file-uploads-faq
+**Gratis-Tarif.** Laut OpenAI-Hilfe (Stand 08.12.2026): 5 Dateien je Projekt, 3 Datei-Uploads pro Tag. Ist die Grenze beim ersten Start erreicht, öffnen Sie die Kit-Datei und fügen ihren Text in den Chat ein. Ab der zweiten Sitzung können Sie auch Ihren Stand als Text einfügen. Quelle: https://help.openai.com/en/articles/8555545-file-uploads-faq
 
-In Claude im Browser geht der Weg ohne Ordner genauso.
+Den Datei-Weg können Sie auch in anderen Chats gehen: Kit-Datei hochladen oder ihren Text einfügen.

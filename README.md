@@ -32,7 +32,7 @@ Einzelheiten: [COWORK.md](COWORK.md).
 
 Ohne „Work“, im Web oder am Handy: Laden Sie [kit-in-einer-datei.md](kit-in-einer-datei.md) selbst herunter (auf GitHub die Datei öffnen, Rohdatei herunterladen) und in einen Chat oder ein Projekt hoch. Einzelheiten: [CHATGPT.md](CHATGPT.md).
 
-Andere Werkzeuge mit Ordnerzugriff (zum Beispiel Claude Code oder Codex) funktionieren wie Weg A, andere Chats im Browser wie der Datei-Weg.
+Andere Werkzeuge mit Ordnerzugriff (zum Beispiel Claude Code oder Codex) können Sie mit demselben Startsatz probieren. Den Datei-Weg können Sie auch in anderen Chats gehen: Kit-Datei hochladen oder ihren Text einfügen.
 
 ## Was drin ist
 
@@ -51,7 +51,7 @@ Andere Werkzeuge mit Ordnerzugriff (zum Beispiel Claude Code oder Codex) funktio
 
 ## Was es nicht ist
 
-Kein Kurs, keine Software und kein Ersatz für Ihr eigenes Urteil. Es macht die KI nicht fehlerfrei, sondern hilft nur, ordentlich anzufangen.
+Kein Kurs, keine Software, kein Ersatz für Ihr Urteil. Es macht die KI nicht fehlerfrei.
 
 ## Lizenz
 

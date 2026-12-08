@@ -1,6 +1,6 @@
 ---
 name: pruefen
-description: Ein Ergebnis gegen „Gute Arbeit“ aus dem Brief prüfen und eine unabhängige Gegenprüfung in einem neuen Chat anleiten. Nutzen, bevor etwas als fertig gilt.
+description: Ein Ergebnis gegen „Gute Arbeit“ prüfen und eine Gegenprüfung in einem neuen Chat anleiten. Nutzen, bevor etwas als fertig gilt.
 ---
 
 # Fertig heißt geprüft

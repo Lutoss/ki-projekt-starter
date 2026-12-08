@@ -1,8 +1,8 @@
 # Projekt: _Name Ihres Vorhabens_
 
-_Hinweis an die KI: Schreib den Brief in den Worten des Menschen und glätte ihn nicht. Fehlt ein Feld, frag nach, statt selbst etwas zu ergänzen, und trag ein: `offen: <Frage>, gefragt am <Datum>`._
+_Hinweis an die KI: Schreib den Brief in den Worten des Menschen und glätte ihn nicht. Fehlt ein Feld, frag nach, statt selbst etwas zu ergänzen, und trag ein: `offen: <Frage>, gefragt am <Datum>`. Entferne die kursiven Hinweise in jedem Teil, den du ausfüllst._
 
-**Einrichtung:** _Station 0 von 6 erledigt (siehe EINRICHTUNG.md im Kit), später „abgeschlossen am <Datum>“._
+**Einrichtung:** noch nicht begonnen
 
 ## So arbeiten wir
 

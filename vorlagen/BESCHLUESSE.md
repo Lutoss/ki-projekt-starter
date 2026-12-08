@@ -1,6 +1,6 @@
 # Beschlüsse
 
-_Neueste oben. Pro Eintrag: Datum, die Entscheidung in einem Satz, „Warum:“ in einem Satz, wenn nötig „Ersetzt:“. Alte Einträge werden markiert („ersetzt am …“), nicht gelöscht. Nennt jemand keinen Grund, wird ohne Warum eingetragen und die Frage nach dem Grund kommt in PROJEKT.md unter „Offen“._
+_Neueste oben. Pro Eintrag: Datum, die Entscheidung in einem Satz, „Warum:“ in einem Satz, wenn nötig „Ersetzt:“. Alte Einträge werden markiert („ersetzt am …“), nicht gelöscht. Nennt jemand keinen Grund, wird ohne Warum eingetragen und die Frage nach dem Grund kommt in PROJEKT.md unter „Offen“. Beim ersten Eintrag entfernt die KI diese Hinweise und das Beispiel._
 
 _Ausgedachtes Beispiel:_
 
